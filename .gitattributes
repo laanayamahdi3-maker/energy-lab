@@ -1,0 +1,3 @@
+# Los ficheros originales no se tocan: ni siquiera los saltos de línea
+tests/muestras/** -text
+datos/originales/** -text
