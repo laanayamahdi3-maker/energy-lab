@@ -11,7 +11,6 @@ SUELTOS = [
     date(2026, 9, 22), date(2026, 9, 23),  # cambio de columnas del mercado continuo
 ]
 ANIOS_GAS = (2024, 2025, 2026)
-PRIMER_DIA_3_SUBASTAS = date(2024, 6, 14)
 
 
 def dias_del_mes(anio, mes):
@@ -25,11 +24,6 @@ def dias_omie(hoy):
     """Los tres meses, los días sueltos y desde hace 5 días hasta pasado mañana."""
     recientes = [hoy + timedelta(days=n) for n in range(-5, 3)]
     return sorted({*(d for m in MESES for d in dias_del_mes(*m)), *SUELTOS, *recientes})
-
-
-def sesiones(dia):
-    """Subastas intradiarias de ese día: 6 hasta el 13 de junio de 2024 y 3 después."""
-    return range(1, 7) if dia < PRIMER_DIA_3_SUBASTAS else range(1, 4)
 
 
 def meses_ree(hoy):

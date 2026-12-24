@@ -3,6 +3,7 @@ import csv
 import hashlib
 import json
 import shutil
+from dataclasses import replace
 
 import pytest
 
@@ -99,6 +100,15 @@ def test_un_fichero_peor_no_sustituye_al_bueno(omie, muestra, tmp_path, nombre, 
     assert foto(tmp_path / "normalizados") == antes
     anotado, = [e for e in leer(tmp_path / "manifiesto/omie.csv") if e["estado"] == "rechazado"]
     assert motivo in anotado["motivo"]
+
+
+def test_un_rechazo_se_vuelve_a_evaluar_si_el_lector_mejora(muestra, tmp_path):
+    def falla(*_):
+        raise ErrorDatos("todavía no lo entiendo")
+    a = Almacen(tmp_path, replace(catalogo.FUENTES["omie"], leer=falla))
+    assert a.guardar("x", DIARIO + ".1", muestra(DIARIO + ".1"), "2026", "u") == "rechazado"
+    a.cerrar()
+    assert meter(Almacen(tmp_path, catalogo.FUENTES["omie"]), DIARIO + ".1", muestra(DIARIO + ".1"))[0] == "nuevo"
 
 
 def test_una_subasta_vacia_queda_anotada_sin_datos(omie, muestra, tmp_path):

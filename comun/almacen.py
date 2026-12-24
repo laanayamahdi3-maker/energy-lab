@@ -20,6 +20,7 @@ from typing import Callable
 from comun.esquema import ErrorDatos, FicheroVacio, a_csv
 
 MANIFIESTO = ("clave", "nombre", "fichero", "estado", "motivo", "datos", "bytes", "sha256", "descargado_utc", "url")
+SIN_FICHERO = ("clave", "estado", "detalle", "consultado_utc")
 CAMBIOS = ("detectado_utc", "serie", "clave", "valor_anterior", "valor_nuevo", "sha256_anterior", "sha256_nuevo")
 MARCA = "__"  # separa el nombre de la huella cuando la fuente cambia un fichero sin cambiarle el nombre
 
@@ -69,6 +70,9 @@ class Almacen:
         self.ruta_manifiesto = self.raiz / "manifiesto" / f"{fuente.nombre}.csv"
         self.ruta_cambios = self.raiz / "cambios" / f"{fuente.nombre}.csv"
         self.manifiesto = _leer_csv(self.ruta_manifiesto)
+        # Lo que se pidió y no llegó: «no_existe» en la fuente o «error» al descargar
+        self.ruta_sin_fichero = self.raiz / "manifiesto" / "sin_fichero" / f"{fuente.nombre}.csv"
+        self.sin_fichero = {e["clave"]: e for e in _leer_csv(self.ruta_sin_fichero)}
 
     def vigentes(self):
         """La última entrada válida de cada clave."""
@@ -91,9 +95,8 @@ class Almacen:
         if anterior and (huella == anterior["sha256"] or nombre == anterior["nombre"]
                          and self.fuente.esencia(contenido) == self.fuente.esencia(self.contenido(anterior))):
             return "igual"
-        if any(e["clave"] == clave and e["sha256"] == huella and e["estado"] == "rechazado" for e in self.manifiesto):
-            return "rechazado"  # ya se anotó
-
+        # Un rechazo anterior del mismo fichero se vuelve a evaluar: el lector puede haber mejorado
+        self.manifiesto = [e for e in self.manifiesto if (e["clave"], e["sha256"], e["estado"]) != (clave, huella, "rechazado")]
         estado, motivo, datos = "aceptado", "", 0
         try:
             filas, repetidas = self.fuente.leer(nombre, contenido)
@@ -132,6 +135,8 @@ class Almacen:
     def cerrar(self):
         """Escribe el manifiesto. Las entradas de una misma clave conservan su orden."""
         self.manifiesto.sort(key=lambda e: e["clave"])
+        if self.sin_fichero or self.ruta_sin_fichero.exists():
+            escribir(self.ruta_sin_fichero, _texto_csv(SIN_FICHERO, [e for _, e in sorted(self.sin_fichero.items())]))
         return escribir(self.ruta_manifiesto, _texto_csv(MANIFIESTO, self.manifiesto))
 
     def normalizar(self):

@@ -11,7 +11,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import date
 from pathlib import Path
 
-from comprobar.muestra import dias_omie, meses_ree, sesiones, tramos_tiempo, ANIOS_GAS
+from comprobar.muestra import dias_omie, meses_ree, tramos_tiempo, ANIOS_GAS
 from fuentes import gas, omie, ree, tiempo
 
 CARPETA = Path("privado") / "muestra"
@@ -22,7 +22,7 @@ def tareas(hoy):
     for dia in dias_omie(hoy):
         for tipo in ("marginalpdbc", "precios_pibcic"):
             yield "omie", f"{tipo}_{dia:%Y%m%d}", lambda t=tipo, d=dia: omie.descargar(t, d)
-        for s in sesiones(dia):
+        for s in omie.sesiones(dia):
             yield "omie", f"marginalpibc_{dia:%Y%m%d}{s:02d}", lambda d=dia, s=s: omie.descargar("marginalpibc", d, s)
     for anio, mes in meses_ree(hoy):
         for dato in ree.RUTAS:

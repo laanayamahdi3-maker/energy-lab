@@ -36,6 +36,18 @@ def test_continuo_cortado(muestra):
         omie.leer_continuo("precios_pibcic_20261223.1", contenido)
 
 
+def test_continuo_con_punto_de_miles(muestra):
+    contenido = muestra("precios_pibcic_20250319.1").replace(b"2025;3;19;1;46,00;0;0;26,78;", b"2025;3;19;1;4.841,69;0;0;-1.195,88;")
+    filas, _ = omie.leer_continuo("precios_pibcic_20250319.1", contenido)
+    assert [f.valor for f in filas if f.periodo_original == 1 and f.variable != "precio_medio"] == [4841.69, -1195.88]
+
+
+@pytest.mark.parametrize("texto", ["1.234", "12.34", "1,234.5", "", "1.23,4", "nan"])
+def test_numeros_ambiguos_se_rechazan(texto):
+    with pytest.raises(ValueError):
+        omie._numero(texto)
+
+
 def respuesta_ree(tipo, valores):
     return json.dumps({"data": {}, "included": [{"type": tipo, "attributes": {"values": [
         {"value": v, "datetime": d} for d, v in valores]}}]}).encode()

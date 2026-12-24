@@ -1,81 +1,68 @@
-"""Crea la matriz de cobertura a partir de la muestra de privado/muestra. No usa internet.
+"""Crea la matriz de cobertura del historial a partir del almacén. No usa internet.
 
     python cobertura.py
 
-Escribe datos/cobertura/muestra.csv (un estado por fuente, serie y día) y
-docs/cobertura.md (el resumen). No contienen ningún valor de las fuentes, solo recuentos.
+Escribe datos/cobertura/historial.csv (un estado por fuente, serie y día) y
+docs/cobertura.md (el resumen).
 """
 
-import json
 from collections import Counter, defaultdict
 from datetime import date, timedelta
 from pathlib import Path
 
+from catalogo import almacen
 from comprobar import cobertura as c
-from comprobar.muestra import (ANIOS_GAS, dias_del_mes, dias_omie, meses_ree, sesiones,
-                               tramos_tiempo)
 from comun.esquema import ErrorDatos
+from fuentes.omie import sesiones
 from fuentes.tiempo import PUNTOS, VARIABLES
+from historial import INICIO, INICIO_TIEMPO, dias, tramos_tiempo
+from normalizar import gas
 
-MUESTRA = Path("privado") / "muestra"
-SERIES_REE = {"demanda": ["Demanda"], "generacion": ["Generación total", "Eólica", "Solar fotovoltaica"]}
 NOMBRES_TIEMPO = {"wind_speed_100m_previous_day2": "Viento, 2 días antes",
                   "shortwave_radiation_previous_day2": "Radiación solar, 2 días antes"}
-RETRASO_REE = 1  # hoy se publica como pronto lo de ayer
 
 
-def matriz(indice, leer, hoy):
-    """{(fuente, serie, día): Celda}. leer(fichero) devuelve sus bytes."""
-    celdas = {}
+def matriz(almacenes, hoy):
+    """{(fuente, serie, día): Celda} de todo lo que debería haber hasta hoy."""
+    celdas, vigentes = {}, {n: a.vigentes() for n, a in almacenes.items()}
 
-    def abrir(clave):
-        d = indice.get(clave, {"estado": "error", "detalle": "sin descargar", "fichero": ""})
-        return d, leer(d["fichero"]) if d["estado"] == "ok" else None
+    def abrir(fuente, clave):
+        """(entrada del manifiesto, contenido, celda si no hay fichero)."""
+        entrada = vigentes[fuente].get(clave)
+        if entrada:
+            return entrada, almacenes[fuente].contenido(entrada), None
+        d = almacenes[fuente].sin_fichero.get(clave, {"estado": "error", "detalle": "sin descargar"})
+        return None, None, lambda dia: c.sin_fichero(d["estado"], d["detalle"], dia, hoy)
 
-    for dia in dias_omie(hoy):
+    for dia in dias(INICIO, hoy):
         previstas = [("Mercado diario", f"marginalpdbc_{dia:%Y%m%d}", 0),
                      ("Mercado continuo", f"precios_pibcic_{dia:%Y%m%d}", None)]
         previstas += [(f"Subasta intradiaria {s}", f"marginalpibc_{dia:%Y%m%d}{s:02d}", s) for s in sesiones(dia)]
         for serie, clave, sesion in previstas:
-            d, contenido = abrir(f"omie/{clave}")
-            if contenido is None:
-                celda = c.sin_fichero(d["estado"], d["detalle"], dia, hoy)
-            elif sesion is None:
-                celda = c.continuo(contenido, dia)
+            entrada, contenido, falta = abrir("omie", clave)
+            if falta:
+                celda = falta(dia)
             else:
-                celda = c.subasta(d["fichero"].split("/")[1], contenido, dia, sesion)
-            version = d["fichero"].rsplit(".", 1)[-1]
-            if contenido is not None and version != "1":
-                celda = celda._replace(nota=f"{celda.nota} versión {version}: OMIE lo corrigió".strip())
+                celda = c.continuo(contenido, dia) if sesion is None else c.subasta(entrada["nombre"], contenido, dia, sesion)
+                version = entrada["nombre"].rsplit(".", 1)[-1]
+                if version != "1":
+                    celda = celda._replace(nota="; ".join(filter(None, [celda.nota, f"versión {version}: OMIE lo corrigió"])))
             celdas["OMIE", serie, dia] = celda
 
-    def diaria(fuente, serie, clave, dias, extraer, retraso):
-        d, contenido = abrir(clave)
+    for anio in range(INICIO.year, hoy.year + 1):
+        del_anio = dias(date(anio, 1, 1), min(date(anio, 12, 31), hoy))
+        entrada, contenido, falta = abrir("gas", str(anio))
         try:
-            if contenido is None:
-                nuevas = {dia: c.sin_fichero(d["estado"], d["detalle"], dia, hoy) for dia in dias}
-            else:
-                nuevas = c.por_dias(extraer(contenido), dias, hoy, retraso)
+            nuevas = ({d: falta(d) for d in del_anio} if falta else
+                      c.por_dias([f.fecha_mercado for f in gas.leer("", contenido)[0]], del_anio, hoy))
         except ErrorDatos as e:
-            nuevas = {dia: c.Celda("formato desconocido", nota=str(e)) for dia in dias}
-        celdas.update({(fuente, serie, dia): celda for dia, celda in nuevas.items()})
+            nuevas = {d: c.Celda("formato desconocido", nota=str(e)) for d in del_anio}
+        celdas.update({("MIBGAS", "Gas, precio medio diario", d): celda for d, celda in nuevas.items()})
 
-    for anio, mes in meses_ree(hoy):
-        for dato, series in SERIES_REE.items():
-            for serie in series:
-                diaria("Red Eléctrica", serie, f"ree/{dato}_{anio}-{mes:02d}", list(dias_del_mes(anio, mes)),
-                       lambda x, s=serie: c.ree(x, s), RETRASO_REE)
-    for anio in ANIOS_GAS:
-        dias = [date(anio, 1, 1) + timedelta(days=n) for n in range(366)]
-        diaria("MIBGAS", "Gas, precio medio diario", f"gas/{anio}", [d for d in dias if d.year == anio], c.gas, 0)
-
-    for desde, hasta in tramos_tiempo():
-        dias = [desde + timedelta(days=n) for n in range((hasta - desde).days + 1)]
-        d, contenido = abrir(f"tiempo/{desde}_{hasta}")
-        if contenido is None:
-            nuevas = {(dia, v): c.Celda("error de descarga", nota=d["detalle"]) for dia in dias for v in VARIABLES}
-        else:
-            nuevas = c.tiempo(contenido, PUNTOS, VARIABLES, dias)
+    for clave, desde, hasta in tramos_tiempo(hoy):
+        entrada, contenido, falta = abrir("tiempo", clave)
+        nuevas = ({(d, v): falta(d) for d in dias(desde, hasta) for v in VARIABLES} if falta
+                  else c.tiempo(contenido, PUNTOS, VARIABLES, dias(desde, hasta)))
         for (dia, v), celda in nuevas.items():
             celdas["Open-Meteo", NOMBRES_TIEMPO[v], dia] = celda
     return celdas
@@ -102,11 +89,13 @@ def resumen(celdas, hoy):
             incidencias[fuente, serie, "disponible, corregido", celda.nota].append(dia)
     usados = [e for e in c.ESTADOS if any(n[e] for n in por_serie.values())]
     lineas = [
-        "# Matriz de cobertura de la muestra", "",
-        f"Prueba hecha el {hoy}. Los números son días. El detalle de cada día está en "
-        "[muestra.csv](../datos/cobertura/muestra.csv).", "",
+        "# Matriz de cobertura del historial", "",
+        f"Desde el {INICIO} hasta el {hoy}; las previsiones, desde el {INICIO_TIEMPO}. Los números son días. "
+        "El detalle de cada día está en [historial.csv](../datos/cobertura/historial.csv).", "",
+        "Red Eléctrica no está: sus datos no se publican hasta aclarar las condiciones. En la prueba de "
+        "7 meses estaban completos.", "",
         "Este fichero lo crea `cobertura.py`; no lo edites a mano.", "",
-        "| Fuente | Serie | Probados | " + " | ".join(e.capitalize() for e in usados) + " |",
+        "| Fuente | Serie | Días | " + " | ".join(e.capitalize() for e in usados) + " |",
         "|---|---|---|" + "---|" * len(usados)]
     for (fuente, serie), n in sorted(por_serie.items()):
         lineas.append(f"| {fuente} | {serie} | {n.total()} | " + " | ".join(str(n[e] or "–") for e in usados) + " |")
@@ -117,13 +106,18 @@ def resumen(celdas, hoy):
 
 
 def main():
-    hoy = date.fromisoformat((MUESTRA / "fecha.txt").read_text().strip())
-    indice = json.loads((MUESTRA / "indice.json").read_text())
-    celdas = matriz(indice, lambda f: (MUESTRA / f).read_bytes(), hoy)
+    almacenes = {n: almacen(n) for n in ("omie", "gas", "tiempo")}
+    # El día de la última descarga, para que repetirlo dé siempre lo mismo
+    hoy = date.fromisoformat(max(
+        momento for a in almacenes.values()
+        for momento in [*(e["descargado_utc"] for e in a.manifiesto),
+                        *(e["consultado_utc"] for e in a.sin_fichero.values())])[:10])
+    celdas = matriz(almacenes, hoy)
     Path("datos/cobertura").mkdir(parents=True, exist_ok=True)
-    Path("datos/cobertura/muestra.csv").write_text(c.a_csv(celdas), encoding="utf-8")
-    Path("docs/cobertura.md").write_text(resumen(celdas, hoy), encoding="utf-8")
-    print(resumen(celdas, hoy))
+    Path("datos/cobertura/historial.csv").write_text(c.a_csv(celdas), encoding="utf-8")
+    texto = resumen(celdas, hoy)
+    Path("docs/cobertura.md").write_text(texto, encoding="utf-8")
+    print(texto)
 
 
 if __name__ == "__main__":

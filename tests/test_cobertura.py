@@ -1,13 +1,13 @@
 """Estados de la matriz de cobertura, con muestras de OMIE y respuestas inventadas de las demás fuentes."""
-import io
 import json
-from datetime import date, datetime, timedelta
+from datetime import date, timedelta
 
-import openpyxl
 import pytest
 
+import catalogo
 import cobertura as principal
 from comprobar import cobertura as c
+from comun.almacen import Almacen
 from comun.esquema import ErrorDatos
 
 HOY = date(2026, 12, 24)
@@ -80,21 +80,6 @@ def test_ree_usa_el_dia_de_madrid():
             c.ree(mala, "Eólica")
 
 
-def test_gas():
-    libro = openpyxl.Workbook()
-    hoja = libro.active
-    hoja.title = c.HOJA_GAS
-    hoja.append(["Delivery day", c.COLUMNA_GAS + "\n[EUR/MWh]"])
-    hoja.append([datetime(2026, 1, 2), 30.5])
-    hoja.append([datetime(2026, 1, 1), None])
-    hoja.append([None, None])
-    salida = io.BytesIO()
-    libro.save(salida)
-    assert c.gas(salida.getvalue()) == [date(2026, 1, 2)]
-    with pytest.raises(ErrorDatos):
-        c.gas(b"<html>")
-
-
 def test_tiempo():
     horas = [f"2024-03-0{d}T{h:02d}:00" for d in (6, 7, 8) for h in range(24)]
     lugar = {"hourly": {"time": horas, "viento": [None] * 42 + [1.0] * 30}}
@@ -105,8 +90,9 @@ def test_tiempo():
         c.tiempo('{"error": true}', ["a", "b"], ["viento"], dias)
 
 
-def test_sin_descargas_todo_es_error_de_descarga():
-    celdas = principal.matriz({}, None, HOY)
+def test_sin_descargas_todo_es_error_de_descarga(tmp_path):
+    vacios = {n: Almacen(tmp_path, catalogo.FUENTES[n]) for n in ("omie", "gas", "tiempo")}
+    celdas = principal.matriz(vacios, HOY)
     assert {x.estado for x in celdas.values()} == {"error de descarga"}
 
 

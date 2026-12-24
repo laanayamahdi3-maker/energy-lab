@@ -8,12 +8,12 @@ Laboratorio para aprender sobre el mercado eléctrico español con datos públic
 |---|---|
 | 1. Base: esquema temporal y tests | Hecho |
 | 2. Prueba por fuente y [matriz de cobertura](docs/cobertura.md) | Hecho |
-| 3. [Originales, manifiesto y normalización](docs/almacen.md) | Hecho con la muestra, en revisión |
-| 4. Historial completo desde enero de 2024 | Pendiente |
+| 3. [Originales, manifiesto y normalización](docs/almacen.md) | Hecho |
+| 4. Historial completo desde enero de 2024 | OMIE y gas, hechos; previsiones, a medias; Red Eléctrica, en espera |
 | 5. Actualización diaria y revisión mensual | Pendiente |
 | 6. Página de estado de los datos | Pendiente |
 
-Todavía no se descarga nada automáticamente. La carpeta `datos/` solo contiene una **muestra** de días sueltos, no el historial completo.
+Todavía no se descarga nada automáticamente. El historial está en `datos/` y llega hasta el 24 de diciembre de 2026. Qué días faltan se ve en la [matriz de cobertura](docs/cobertura.md).
 
 ## Qué hay en cada carpeta
 
@@ -27,9 +27,10 @@ Todavía no se descarga nada automáticamente. La carpeta `datos/` solo contiene
 | `datos/` | Los datos publicados: [cómo se guardan](docs/almacen.md). |
 | `fuentes/` | Descarga de cada fuente: OMIE, Red Eléctrica, MIBGAS y Open-Meteo. |
 | `comprobar/` | Qué días se prueban y cómo se decide el estado de cada uno. |
+| `historial.py` | Descarga el historial completo. Se puede cortar y repetir. |
 | `descargar_muestra.py` | Descarga la muestra en `privado/`, que no se sube a GitHub. |
 | `procesar_muestra.py` | Guarda esa muestra en `datos/` y la convierte al formato común. |
-| `cobertura.py` | Crea la matriz de cobertura con esa muestra. |
+| `cobertura.py` | Crea la matriz de cobertura del historial. |
 | `tests/` | Pruebas automáticas, con ficheros de muestra y sin internet. |
 | `docs/` | Esquema temporal, hallazgos, decisiones, fuentes y licencias. |
 

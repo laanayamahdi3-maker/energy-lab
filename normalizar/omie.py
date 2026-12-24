@@ -60,6 +60,16 @@ COLUMNAS_CONTINUO = [[f"{que}{zona}" for que in ("Máximo", "Mínimo", "Medio") 
                      for zonas in (("ES", "PT", "MO"), ("ES", "PT"))]
 
 
+NUMERO = re.compile(r"-?(\d+|\d{1,3}(\.\d{3})+(?=,))(,\d+)?")
+
+
+def _numero(texto):
+    """«4.841,69» → 4841.69. El continuo usa coma decimal y punto de miles."""
+    if not NUMERO.fullmatch(texto):
+        raise ValueError(f"número no reconocido: {texto!r}")
+    return float(texto.replace(".", "").replace(",", "."))
+
+
 def lineas_continuo(contenido, dia):
     """[(periodo, {columna: precio})] de un fichero del mercado continuo."""
     try:
@@ -77,7 +87,7 @@ def lineas_continuo(contenido, dia):
     for c in lineas[cabecera + 1:-1]:
         try:
             fecha, periodo = date(*map(int, c[:3])), int(c[3])
-            precios = dict(zip(columnas, (float(x.replace(",", ".")) for x in c[4:4 + len(columnas)]), strict=True))
+            precios = dict(zip(columnas, map(_numero, c[4:4 + len(columnas)]), strict=True))
         except (ValueError, IndexError) as e:
             raise ErrorDatos(f"línea no válida: {c[:4]}") from e
         if fecha != dia:

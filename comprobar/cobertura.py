@@ -125,24 +125,6 @@ def ree(contenido, serie):
         raise ErrorDatos(f"respuesta de REE no reconocida: {type(e).__name__}") from e
 
 
-HOJA_GAS = "MIBGAS Indexes"
-COLUMNA_GAS = "MIBGAS PVB Average Price Index Day-Ahead"
-
-
-def gas(contenido):
-    """Días de gas con precio medio del producto diario."""
-    import openpyxl  # tarda en cargar y solo hace falta aquí
-    try:
-        libro = openpyxl.load_workbook(io.BytesIO(contenido), read_only=True, data_only=True)
-        filas = libro[HOJA_GAS].iter_rows(values_only=True)
-        cabecera = [str(c or "").split("\n")[0].strip() for c in next(filas)]
-        columna = cabecera.index(COLUMNA_GAS)
-        assert cabecera[0] == "Delivery day"
-    except Exception as e:  # openpyxl lanza errores muy variados con un Excel roto
-        raise ErrorDatos(f"Excel de MIBGAS no reconocido: {type(e).__name__}") from e
-    return [f[0].date() for f in filas if isinstance(f[0], datetime) and isinstance(f[columna], (int, float))]
-
-
 # --- Previsiones del tiempo -------------------------------------------------
 
 def tiempo(contenido, puntos, variables, dias):

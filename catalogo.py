@@ -1,9 +1,17 @@
 """Qué fuentes hay, cómo se lee cada una y dónde se guarda."""
 
 import json
+import re
+from datetime import datetime
 from pathlib import Path
 
+import requests
+
 from comun.almacen import Almacen, Fuente, version_omie
+from fuentes import gas as f_gas
+from fuentes import omie as f_omie
+from fuentes import ree as f_ree
+from fuentes import tiempo as f_tiempo
 from normalizar import gas, omie, ree, tiempo
 
 PUBLICO = Path("datos")
@@ -41,3 +49,25 @@ RAICES = {"omie": PUBLICO, "ree": PRIVADO, "gas": PUBLICO, "tiempo": PUBLICO}
 
 def almacen(nombre, raices=RAICES):
     return Almacen(raices[nombre], FUENTES[nombre])
+
+
+def direccion(peticion):
+    url, params = peticion
+    return requests.Request("GET", url, params=params).prepare().url
+
+
+def guardar_original(a, fuente, clave, nombre, contenido, momento):
+    """Cada fuente tiene su forma de nombrar y agrupar los ficheros."""
+    if fuente == "omie":
+        anio = re.search(r"_(\d{4})", nombre)[1]
+        return a.guardar(clave, nombre, contenido, momento, direccion(f_omie.peticion(nombre)), f"{nombre.split('_2')[0]}/{anio}")
+    if fuente == "ree":
+        dato, anio, mes = re.fullmatch(r"(\w+)_(\d{4})-(\d{2})\.json", nombre).groups()
+        return a.guardar(clave, nombre, contenido, momento, direccion(f_ree.peticion(dato, int(anio), int(mes))))
+    if fuente == "tiempo":
+        desde, hasta = (datetime.fromisoformat(x) for x in Path(nombre).stem.split("_"))
+        return a.guardar(clave, nombre, contenido, momento, direccion(f_tiempo.peticion(desde.date(), hasta.date())))
+    url = direccion(f_gas.peticion(clave))
+    resultado = a.guardar(clave, f"indices_{clave}.csv", gas.hoja(contenido), momento, url)
+    a.archivar(f"excel/{clave}", f"excel/MIBGAS_Data_{clave}_{momento[:7]}.xlsx", contenido, momento, url)  # uno al mes
+    return resultado
