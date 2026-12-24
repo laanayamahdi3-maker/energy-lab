@@ -1,6 +1,6 @@
 """Lectura de ficheros reales de OMIE guardados en tests/muestras/omie."""
 import hashlib
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 
 import pytest
 
@@ -17,6 +17,8 @@ DIARIO = "marginalpdbc_20251001.1"
     ("marginalpdbc_20251001.1", 96, 15),   # primer día por cuartos
     ("marginalpdbc_20251026.1", 100, 15),
     ("marginalpdbc_20260329.1", 92, 15),
+    ("marginalpibc_2024011002.1", 28, 60),  # con las 4 últimas horas del día anterior
+    ("marginalpibc_2024033104.1", 20, 60),
     ("marginalpibc_2025031701.1", 24, 60),
     ("marginalpibc_2025031801.1", 24, 60),
     ("marginalpibc_2025031901.1", 96, 15),
@@ -40,6 +42,24 @@ def test_la_tercera_subasta_empieza_a_mediodia(muestra):
     primera = omie.leer(nombre, muestra(nombre))[0][0]
     assert (primera.mercado, primera.sesion, primera.periodo_original) == ("intradiario", 3, 49)
     assert primera.inicio_utc == datetime(2026, 7, 1, 10, 0, tzinfo=timezone.utc)  # 12:00 en Madrid
+
+
+def test_la_misma_hora_en_subastas_de_dos_dias_se_conserva(muestra):
+    filas = [f for n in ("marginalpibc_2024011002.1", "marginalpibc_2024011102.1") for f in omie.leer(n, muestra(n))[0]]
+    hora_21 = [f for f in filas if f.zona == "ES" and f.fecha_mercado == date(2024, 1, 10) and f.periodo_original == 21]
+    assert {f.fecha_sesion: f.valor for f in hora_21} == {date(2024, 1, 10): 122.0, date(2024, 1, 11): 154.11}
+    assert len({f.clave for f in filas}) == len(filas)
+    assert huecos(filas) == []
+
+
+def test_solo_la_segunda_subasta_puede_traer_el_dia_anterior(muestra):
+    with pytest.raises(ErrorDatos):
+        omie.leer("marginalpibc_2024011003.1", muestra("marginalpibc_2024011002.1"))
+
+
+def test_fichero_publicado_vacio(muestra):
+    with pytest.raises(omie.FicheroVacio):
+        omie.leer("marginalpibc_2025100801.1", muestra("marginalpibc_2025100801.1"))
 
 
 def test_cada_fila_apunta_a_su_fichero_original(muestra):

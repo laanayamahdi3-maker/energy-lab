@@ -11,4 +11,4 @@ Condiciones leídas el 22 de diciembre de 2026. Este resumen no es asesoramiento
 
 El aviso legal de REE no menciona su API de datos. Está pendiente preguntarlo antes de publicar el historial completo.
 
-De momento solo se usan datos de OMIE. Los datos normalizados son elaboración propia a partir de la fuente citada.
+De momento solo se publican unos ficheros de muestra de OMIE y la matriz de cobertura, que contiene recuentos y no valores de las fuentes.

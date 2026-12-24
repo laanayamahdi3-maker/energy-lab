@@ -7,13 +7,13 @@ Laboratorio para aprender sobre el mercado eléctrico español con datos públic
 | Paso de la fase 0 | Estado |
 |---|---|
 | 1. Base: esquema temporal y tests | Hecho |
-| 2. Prueba por fuente y matriz de cobertura | Pendiente |
+| 2. Prueba por fuente y [matriz de cobertura](docs/cobertura.md) | Hecho, en revisión |
 | 3. Originales, manifiesto y normalización | Pendiente |
 | 4. Historial completo desde enero de 2024 | Pendiente |
 | 5. Actualización diaria y revisión mensual | Pendiente |
 | 6. Página de estado de los datos | Pendiente |
 
-Todavía no se descarga nada automáticamente. Los únicos datos son 10 ficheros de OMIE que sirven de muestra para los tests.
+Todavía no se descarga nada automáticamente. Los únicos datos de precios son unos pocos ficheros de OMIE que sirven de muestra para los tests.
 
 ## Qué hay en cada carpeta
 
@@ -22,8 +22,12 @@ Todavía no se descarga nada automáticamente. Los únicos datos son 10 ficheros
 | `comun/horas.py` | Convierte «día y periodo» en un intervalo exacto en UTC. |
 | `comun/esquema.py` | El formato común de los datos y sus reglas. |
 | `normalizar/omie.py` | Pasa los ficheros de precios de OMIE al formato común. |
+| `fuentes/` | Descarga de cada fuente: OMIE, Red Eléctrica, MIBGAS y Open-Meteo. |
+| `comprobar/` | Qué días se prueban y cómo se decide el estado de cada uno. |
+| `descargar_muestra.py` | Descarga la muestra en `privado/`, que no se sube a GitHub. |
+| `cobertura.py` | Crea la matriz de cobertura con esa muestra. |
 | `tests/` | Pruebas automáticas, con ficheros de muestra y sin internet. |
-| `docs/` | Esquema temporal, decisiones, fuentes y licencias. |
+| `docs/` | Esquema temporal, hallazgos, decisiones, fuentes y licencias. |
 
 ## Pasar los tests
 
@@ -51,4 +55,4 @@ Si todo va bien, la última línea dice `passed` en verde. GitHub también las e
 
 ## Fuentes
 
-Precios: OMIE. Las condiciones de uso de cada fuente están en [docs/fuentes-y-licencias.md](docs/fuentes-y-licencias.md).
+Precios de la electricidad: OMIE. Generación y demanda: Red Eléctrica. Gas: MIBGAS. Previsiones del tiempo: [Open-Meteo](https://open-meteo.com/) (CC BY 4.0). Las condiciones de uso de cada fuente están en [docs/fuentes-y-licencias.md](docs/fuentes-y-licencias.md).

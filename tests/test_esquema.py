@@ -11,7 +11,7 @@ from comun.horas import ZONA, intervalo_periodo
 def fila(periodo=1, valor=50.0, **cambios):
     dia = date(2026, 7, 1)
     inicio, fin = intervalo_periodo(dia, periodo, 15)
-    return replace(Fila(inicio, fin, 15, dia, periodo, "diario", 0, "ES", "precio", valor,
+    return replace(Fila(inicio, fin, 15, dia, periodo, "diario", 0, dia, "ES", "precio", valor,
                         "EUR/MWh", "OMIE", "a" * 64), **cambios)
 
 

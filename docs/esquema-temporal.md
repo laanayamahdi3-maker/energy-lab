@@ -11,6 +11,7 @@ Cada fila es un valor en un intervalo de tiempo. El inicio y el fin se guardan s
 | `periodo_original` | `50` | Número que usó la fuente |
 | `mercado` | `diario` | `diario` o `intradiario`; se añadirán más |
 | `sesion` | `0` | Número de subasta; 0 si no hay sesiones |
+| `fecha_sesion` | `2025-10-01` | Día al que pertenece la subasta |
 | `zona` | `ES` | `ES` o `PT` |
 | `variable` | `precio` | Qué se mide |
 | `valor` | `95.46` | Con punto decimal; puede ser negativo |
@@ -20,10 +21,14 @@ Cada fila es un valor en un intervalo de tiempo. El inicio y el fin se guardan s
 
 ## Reglas
 
-- **Clave única:** fuente, mercado, sesión, zona, variable e inicio. Una fila repetida igual se descarta y se cuenta; con otro valor, es un error.
+- **Clave única:** fuente, mercado, sesión, zona, variable, inicio y fecha de sesión. Una fila repetida igual se descarta y se cuenta; con otro valor, es un error.
 - **Duración:** depende del mercado y de la fecha, no del número de líneas del fichero.
 - **Sin inventar detalle:** un precio por hora se guarda como una hora, no como cuatro cuartos iguales.
 - **Repetible:** las mismas filas producen siempre el mismo CSV. La hora de descarga no va aquí, sino en el futuro manifiesto.
+
+## Dos precios para la misma hora
+
+Hasta el 13 de junio de 2024, la 2.ª subasta intradiaria de cada día incluía también las 4 últimas horas del día anterior. Esas horas tienen, por tanto, dos precios de la «2.ª subasta», de dos días distintos. `fecha_sesion` los distingue.
 
 ## Paso de horas a cuartos de hora
 

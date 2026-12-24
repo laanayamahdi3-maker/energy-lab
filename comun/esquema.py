@@ -27,6 +27,7 @@ class Fila:
     periodo_original: int
     mercado: str
     sesion: int  # 0 si el mercado no tiene sesiones
+    fecha_sesion: date  # día al que pertenece la subasta; casi siempre igual a fecha_mercado
     zona: str
     variable: str
     valor: float
@@ -54,7 +55,7 @@ class Fila:
     @property
     def clave(self):
         """No puede haber dos filas con la misma clave."""
-        return (*self.serie, self.inicio_utc)
+        return (*self.serie, self.inicio_utc, self.fecha_sesion)
 
 
 def sin_duplicados(filas):
@@ -79,6 +80,8 @@ def huecos(filas):
     encontrados, anterior = [], None
     for f in sorted(filas, key=lambda f: f.clave):
         if anterior is not None and anterior.serie == f.serie:
+            if (f.inicio_utc, f.fin_utc) == (anterior.inicio_utc, anterior.fin_utc):
+                continue  # la misma hora en dos subastas de días distintos
             if f.inicio_utc < anterior.fin_utc:
                 raise ErrorDatos(f"dos periodos se solapan en {f.inicio_utc}")
             if f.inicio_utc > anterior.fin_utc:
@@ -105,7 +108,7 @@ def desde_csv(texto):
         inicio_utc=_instante(d["inicio_utc"]), fin_utc=_instante(d["fin_utc"]),
         duracion_min=int(d["duracion_min"]), fecha_mercado=date.fromisoformat(d["fecha_mercado"]),
         periodo_original=int(d["periodo_original"]), mercado=d["mercado"], sesion=int(d["sesion"]),
-        zona=d["zona"], variable=d["variable"], valor=float(d["valor"]), unidad=d["unidad"],
+        fecha_sesion=date.fromisoformat(d["fecha_sesion"]), zona=d["zona"], variable=d["variable"], valor=float(d["valor"]), unidad=d["unidad"],
         fuente=d["fuente"], original_sha256=d["original_sha256"],
     ) for d in csv.DictReader(io.StringIO(texto))]
 
