@@ -9,5 +9,7 @@
 | 2026-12-24 | El tiempo observado nunca sustituye a una previsión en las pruebas de modelos | Sería ver el futuro |
 | 2026-12-24 | De MIBGAS se guarda un Excel completo al mes y la hoja de índices cuando cambie | Cada Excel pesa 3,4 MB |
 | 2026-12-24 | Campo `fecha_sesion` en el esquema | Hasta junio de 2024 hay horas con dos precios de la 2.ª subasta |
+| 2026-12-24 | Los datos de Red Eléctrica no se publican por ahora | Falta que aclaren si se puede publicar una copia de su API |
+| 2026-12-24 | Un 0 en los tres precios del continuo no se guarda como precio | Significa que no hubo negociación |
 
 El lector de OMIE parte de uno que ya funcionaba en un proyecto anterior del autor. Se ha reescrito y no queda ninguna conexión entre los dos.

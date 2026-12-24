@@ -31,6 +31,7 @@ def test_el_codigo_no_usa_el_otro_proyecto():
 
 def test_no_hay_secretos_ni_correos():
     encontrados = [(str(f.relative_to(RAIZ)), que) for f in ficheros()
+                   if f.suffix != ".xlsx"  # comprimido: sus bytes al azar dan falsas alarmas
                    for que, patron in SECRETOS.items()
                    if re.search(patron, f.read_text(encoding="utf-8", errors="ignore"))]
     assert encontrados == []

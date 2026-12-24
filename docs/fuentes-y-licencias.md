@@ -11,4 +11,4 @@ Condiciones leídas el 22 de diciembre de 2026. Este resumen no es asesoramiento
 
 El aviso legal de REE no menciona su API de datos. Está pendiente preguntarlo antes de publicar el historial completo.
 
-De momento solo se publican unos ficheros de muestra de OMIE y la matriz de cobertura, que contiene recuentos y no valores de las fuentes.
+De OMIE, MIBGAS y Open-Meteo se publican los originales sin modificar y, aparte, una versión con el formato cambiado (`datos/normalizados/`), que es elaboración propia. De Red Eléctrica solo se publica la matriz de cobertura, que contiene recuentos y no valores.

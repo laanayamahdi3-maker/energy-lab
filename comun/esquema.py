@@ -11,11 +11,22 @@ import re
 from dataclasses import dataclass, fields
 from datetime import date, datetime, timedelta, timezone
 
-UNIDADES = {"precio": "EUR/MWh"}  # se ampliará con cada fuente nueva
+UNIDADES = {
+    "precio": "EUR/MWh", "precio_max": "EUR/MWh", "precio_min": "EUR/MWh", "precio_medio": "EUR/MWh",
+    "demanda": "MWh", "viento_100m": "km/h", "radiacion_solar": "W/m2",
+}
+
+
+def unidad(variable):
+    return "MWh" if variable.startswith("generacion_") else UNIDADES.get(variable)
 
 
 class ErrorDatos(ValueError):
     """Los datos no cumplen el esquema: no se deben guardar."""
+
+
+class FicheroVacio(ErrorDatos):
+    """El fichero es correcto pero la fuente lo publicó sin ningún dato."""
 
 
 @dataclass(frozen=True)
@@ -35,18 +46,16 @@ class Fila:
     fuente: str
     original_sha256: str
 
+    # No puede haber dos filas con la misma clave
+    CLAVE = ("fuente", "mercado", "sesion", "zona", "variable", "inicio_utc", "fecha_sesion")
+
     def __post_init__(self):
         for nombre in ("inicio_utc", "fin_utc"):
             if getattr(self, nombre).utcoffset() != timedelta(0):
                 raise ErrorDatos(f"{nombre} debe estar en UTC")
         if self.duracion_min <= 0 or self.fin_utc - self.inicio_utc != timedelta(minutes=self.duracion_min):
             raise ErrorDatos("la duración no coincide con el inicio y el fin")
-        if not math.isfinite(self.valor):
-            raise ErrorDatos("el valor no es un número")
-        if UNIDADES.get(self.variable) != self.unidad:
-            raise ErrorDatos(f"unidad {self.unidad!r} no válida para {self.variable!r}")
-        if not re.fullmatch(r"[0-9a-f]{64}", self.original_sha256):
-            raise ErrorDatos("falta la huella SHA-256 del fichero original")
+        _comprobar_comunes(self)
 
     @property
     def serie(self):
@@ -54,8 +63,51 @@ class Fila:
 
     @property
     def clave(self):
-        """No puede haber dos filas con la misma clave."""
-        return (*self.serie, self.inicio_utc, self.fecha_sesion)
+        return tuple(getattr(self, c) for c in self.CLAVE)
+
+
+@dataclass(frozen=True)
+class Prevision:
+    """Una previsión del tiempo: qué se esperaba, para cuándo y desde cuándo se sabía."""
+    valido_utc: datetime
+    agregacion: str  # "instante" o "media de la hora anterior"
+    emision_utc: datetime
+    emision_tipo: str  # "real" o "inferida"
+    disponible_utc: datetime  # estimación prudente de cuándo se pudo consultar
+    horizonte_h: int
+    modelo: str
+    punto: str
+    variable: str
+    valor: float
+    unidad: str
+    apto_backtesting: str  # "sí", "no" o "sin confirmar"
+    fuente: str
+    original_sha256: str
+
+    CLAVE = ("fuente", "modelo", "punto", "variable", "horizonte_h", "valido_utc")
+
+    def __post_init__(self):
+        for nombre in ("valido_utc", "emision_utc", "disponible_utc"):
+            if getattr(self, nombre).utcoffset() != timedelta(0):
+                raise ErrorDatos(f"{nombre} debe estar en UTC")
+        if not self.emision_utc <= self.disponible_utc < self.valido_utc:
+            raise ErrorDatos("una previsión debe estar disponible antes de la hora que predice")
+        if self.apto_backtesting not in ("sí", "no", "sin confirmar"):
+            raise ErrorDatos(f"apto_backtesting no válido: {self.apto_backtesting!r}")
+        _comprobar_comunes(self)
+
+    @property
+    def clave(self):
+        return tuple(getattr(self, c) for c in self.CLAVE)
+
+
+def _comprobar_comunes(fila):
+    if not math.isfinite(fila.valor):
+        raise ErrorDatos("el valor no es un número")
+    if unidad(fila.variable) != fila.unidad:
+        raise ErrorDatos(f"unidad {fila.unidad!r} no válida para {fila.variable!r}")
+    if not re.fullmatch(r"[0-9a-f]{64}", fila.original_sha256):
+        raise ErrorDatos("falta la huella SHA-256 del fichero original")
 
 
 def sin_duplicados(filas):
@@ -95,7 +147,7 @@ def a_csv(filas):
     filas, _ = sin_duplicados(filas)
     salida = io.StringIO()
     escritor = csv.writer(salida, lineterminator="\n")
-    nombres = [c.name for c in fields(Fila)]
+    nombres = [c.name for c in fields(filas[0] if filas else Fila)]
     escritor.writerow(nombres)
     for f in filas:
         escritor.writerow([_texto(getattr(f, n)) for n in nombres])

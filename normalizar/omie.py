@@ -10,15 +10,11 @@ import hashlib
 import re
 from datetime import date, timedelta
 
-from comun.esquema import ErrorDatos, Fila, sin_duplicados
+from comun.esquema import ErrorDatos, FicheroVacio, Fila, sin_duplicados
 from comun.horas import duracion_min, intervalo_periodo
 
 NOMBRE = re.compile(r"(marginalpdbc|marginalpibc)_(\d{4})(\d{2})(\d{2})(\d{2})?\.(\d+)")
 MERCADOS = {"marginalpdbc": "diario", "marginalpibc": "intradiario"}
-
-
-class FicheroVacio(ErrorDatos):
-    """El fichero está completo pero no trae precios. OMIE lo publica así algunos días."""
 
 
 def leer(nombre, contenido):
@@ -56,4 +52,61 @@ def leer(nombre, contenido):
                   for zona, valor in precios.items()]
     if not filas:
         raise FicheroVacio(f"{nombre}: OMIE lo publicó sin ningún periodo")
+    return sin_duplicados(filas)
+
+
+# Hasta el 22 de septiembre de 2026 había también columnas de Marruecos (MO), siempre a cero
+COLUMNAS_CONTINUO = [[f"{que}{zona}" for que in ("Máximo", "Mínimo", "Medio") for zona in zonas]
+                     for zonas in (("ES", "PT", "MO"), ("ES", "PT"))]
+
+
+def lineas_continuo(contenido, dia):
+    """[(periodo, {columna: precio})] de un fichero del mercado continuo."""
+    try:
+        texto = contenido.decode("utf-8")
+    except UnicodeDecodeError:
+        texto = contenido.decode("latin-1")
+    lineas = [l.split(";") for l in texto.splitlines()]
+    cabecera = next((i for i, c in enumerate(lineas) if c[0] == "Año"), None)
+    columnas = [x.strip() for x in lineas[cabecera][4:] if x.strip()] if cabecera is not None else []
+    if columnas not in COLUMNAS_CONTINUO:
+        raise ErrorDatos("cabecera distinta")
+    if set("".join(lineas[-1])) or len(lineas[-1]) < 2:
+        raise ErrorDatos("falta la línea final; puede estar cortado")
+    salida = []
+    for c in lineas[cabecera + 1:-1]:
+        try:
+            fecha, periodo = date(*map(int, c[:3])), int(c[3])
+            precios = dict(zip(columnas, (float(x.replace(",", ".")) for x in c[4:4 + len(columnas)]), strict=True))
+        except (ValueError, IndexError) as e:
+            raise ErrorDatos(f"línea no válida: {c[:4]}") from e
+        if fecha != dia:
+            raise ErrorDatos("contiene otro día")
+        salida.append((periodo, precios))
+    if not salida:
+        raise FicheroVacio("fichero sin ningún periodo")
+    return salida
+
+
+def leer_continuo(nombre, contenido):
+    """(filas, repetidas descartadas) del mercado continuo.
+
+    Si máximo, mínimo y medio son 0 a la vez, no hubo negociación: no se crea ninguna
+    fila, porque guardar un 0 sería inventar un precio.
+    """
+    m = re.fullmatch(r"precios_pibcic_(\d{4})(\d{2})(\d{2})\.\d+", nombre)
+    if not m:
+        raise ErrorDatos(f"nombre de fichero desconocido: {nombre!r}")
+    dia = date(int(m[1]), int(m[2]), int(m[3]))
+    huella, minutos, filas = hashlib.sha256(contenido).hexdigest(), duracion_min("intradiario", dia), []
+    for periodo, p in lineas_continuo(contenido, dia):
+        try:
+            inicio, fin = intervalo_periodo(dia, periodo, minutos)
+        except ValueError as e:
+            raise ErrorDatos(f"{nombre}: {e}") from e
+        for zona in ("ES", "PT"):
+            valores = {"precio_max": p[f"Máximo{zona}"], "precio_min": p[f"Mínimo{zona}"], "precio_medio": p[f"Medio{zona}"]}
+            if any(valores.values()):
+                filas += [Fila(inicio, fin, minutos, dia, periodo, "continuo", 0, dia, zona, variable, valor,
+                               "EUR/MWh", "OMIE", huella) for variable, valor in valores.items()]
     return sin_duplicados(filas)

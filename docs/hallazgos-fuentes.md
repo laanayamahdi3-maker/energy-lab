@@ -9,7 +9,7 @@ Prueba del 24 de diciembre de 2026 con una muestra: enero de 2024, marzo y octub
 - **Horas del día anterior:** con el sistema de 6, la 2.ª subasta incluía también las 4 últimas horas del día anterior. Por eso el esquema tiene `fecha_sesion`.
 - **Subastas vacías:** 5 ficheros de la muestra están publicados sin precios y no tienen versión corregida. Se marcan «vacía», no se rellenan. El fichero no explica el motivo.
 - **Mercado continuo:** no existe el fichero del día en curso. El 23 de septiembre de 2026 desaparecieron las columnas de Marruecos, y los últimos ficheros usan otra codificación de texto.
-- **Ceros del continuo:** un precio 0 a la vez en máximo, mínimo y medio parece significar «sin negociación». Es una interpretación por confirmar antes de usarlo como precio.
+- **Ceros del continuo:** un 0 a la vez en máximo, mínimo y medio se interpreta como «sin negociación». En la muestra solo ocurre en Portugal, nunca en España. Es una deducción nuestra; OMIE no lo explica en el fichero.
 
 ## Red Eléctrica
 

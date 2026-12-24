@@ -17,10 +17,14 @@ PUNTOS = {
 }
 
 
-def descargar(desde, hasta):
-    return pedir(URL, {
+def peticion(desde, hasta):
+    return URL, {
         "latitude": ",".join(str(p[0]) for p in PUNTOS.values()),
         "longitude": ",".join(str(p[1]) for p in PUNTOS.values()),
         "models": MODELO, "hourly": ",".join(VARIABLES), "timezone": "GMT",
         "start_date": desde.isoformat(), "end_date": hasta.isoformat(),
-    })
+    }
+
+
+def descargar(desde, hasta):
+    return pedir(*peticion(desde, hasta))

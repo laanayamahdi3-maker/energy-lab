@@ -83,39 +83,15 @@ def subasta(nombre, contenido, dia, sesion=0):
     return comparar(zonas["ES"], esperados, repetidas)
 
 
-# Hasta el 22 de septiembre de 2026 había también columnas de Marruecos (MO)
-COLUMNAS_CONTINUO = [[f"{que}{zona}" for que in ("Máximo", "Mínimo", "Medio") for zona in zonas]
-                     for zonas in (("ES", "PT", "MO"), ("ES", "PT"))]
-
-
 def continuo(contenido, dia):
-    """Mercado continuo. Un 0 en precio máximo, mínimo y medio se cuenta como «sin negociación»."""
+    """Mercado continuo."""
     esperados = range(1, periodos_del_dia(dia, duracion_min("intradiario", dia)) + 1)
     try:
-        texto = contenido.decode("utf-8")
-    except UnicodeDecodeError:
-        texto = contenido.decode("latin-1")
-    lineas = [l.split(";") for l in texto.splitlines()]
-    cabecera = next((i for i, c in enumerate(lineas) if c[0] == "Año"), None)
-    columnas = [x.strip() for x in lineas[cabecera][4:] if x.strip()] if cabecera is not None else []
-    if columnas not in COLUMNAS_CONTINUO:
-        return Celda("formato desconocido", 0, len(esperados), "cabecera distinta")
-    periodos, sin_negocio = Counter(), 0
-    for c in lineas[cabecera + 1:]:
-        if not c[0].strip():
-            continue
-        try:
-            fecha, periodo = date(*map(int, c[:3])), int(c[3])
-            precios = dict(zip(columnas, (float(x.replace(",", ".")) for x in c[4:4 + len(columnas)]), strict=True))
-        except ValueError:
-            return Celda("formato desconocido", len(periodos), len(esperados), f"línea no válida: {c[:4]}")
-        if fecha != dia:
-            return Celda("formato desconocido", len(periodos), len(esperados), "contiene otro día")
-        periodos[periodo] += 1
-        sin_negocio += precios["MáximoES"] == precios["MínimoES"] == precios["MedioES"] == 0
-    celda = comparar(periodos, esperados, sum(n - 1 for n in periodos.values()))
-    nota = f"España sin negociación en {sin_negocio} periodos" if sin_negocio else ""
-    return celda._replace(nota=celda.nota or nota)
+        lineas = omie.lineas_continuo(contenido, dia)
+    except ErrorDatos as e:
+        return Celda("formato desconocido", 0, len(esperados), str(e))
+    periodos = Counter(periodo for periodo, _ in lineas)
+    return comparar(periodos, esperados, sum(n - 1 for n in periodos.values()))
 
 
 # --- Datos diarios: Red Eléctrica y MIBGAS ----------------------------------
