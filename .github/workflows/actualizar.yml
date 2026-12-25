@@ -1,0 +1,55 @@
+name: Actualizar datos
+
+# Cada día, a las 08:52 UTC: después de que salga la previsión de las 00 y antes de
+# que cierre el mercado diario (las 12:00 en España). El día 2 de cada mes vuelve a
+# consultar todo el historial, por si OMIE o MIBGAS corrigieron algo antiguo.
+on:
+  schedule:
+    - cron: "52 8 * * *"
+    - cron: "17 3 2 * *"
+  workflow_dispatch:
+    inputs:
+      completa:
+        description: Revisar todo el historial (tarda más)
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: actualizar
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      COMPLETA: ${{ (github.event.schedule == '17 3 2 * *' || inputs.completa) && '--completa' || '' }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt pytest
+      - name: Descargar y comparar
+        id: datos
+        continue-on-error: true  # lo que sí llegó se guarda; el aviso va al final
+        run: python actualizar.py $COMPLETA
+      - name: Comprobar los datos antes de guardarlos
+        run: python -m pytest -q
+      - name: Guardar los cambios
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add datos docs/cobertura.md
+          git diff --cached --quiet && echo "Sin cambios" && exit 0
+          git commit -q -m "Datos del $(date -u +%F)${COMPLETA:+ (revisión completa)}"
+          git pull -q --rebase origin main
+          git push -q
+      - name: Avisar si hubo problemas
+        if: steps.datos.outcome == 'failure'
+        run: echo "::error::Hubo problemas al descargar. Mira el paso «Descargar y comparar»." && exit 1

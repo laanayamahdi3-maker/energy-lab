@@ -10,10 +10,10 @@ Laboratorio para aprender sobre el mercado eléctrico español con datos públic
 | 2. Prueba por fuente y [matriz de cobertura](docs/cobertura.md) | Hecho |
 | 3. [Originales, manifiesto y normalización](docs/almacen.md) | Hecho |
 | 4. Historial completo desde enero de 2024 | OMIE, gas y previsiones, hechos; Red Eléctrica, en espera |
-| 5. Actualización diaria y revisión mensual | Pendiente |
+| 5. [Actualización diaria y revisión mensual](docs/actualizacion.md) | En prueba: debe funcionar tres días seguidos sin ayuda |
 | 6. Página de estado de los datos | Pendiente |
 
-Todavía no se descarga nada automáticamente. El historial está en `datos/` y llega hasta el 25 de diciembre de 2026. Qué días faltan se ve en la [matriz de cobertura](docs/cobertura.md).
+GitHub actualiza los datos cada día. El historial está en `datos/` y empieza en enero de 2024. Qué días faltan se ve en la [matriz de cobertura](docs/cobertura.md).
 
 ## Qué hay en cada carpeta
 
@@ -28,6 +28,7 @@ Todavía no se descarga nada automáticamente. El historial está en `datos/` y 
 | `fuentes/` | Descarga de cada fuente: OMIE, Red Eléctrica, MIBGAS y Open-Meteo. |
 | `comprobar/` | Qué días se prueban y cómo se decide el estado de cada uno. |
 | `historial.py` | Descarga el historial completo. Se puede cortar y repetir. |
+| `actualizar.py` | Pone al día los datos y detecta correcciones. |
 | `descargar_muestra.py` | Descarga la muestra en `privado/`, que no se sube a GitHub. |
 | `procesar_muestra.py` | Guarda esa muestra en `datos/` y la convierte al formato común. |
 | `cobertura.py` | Crea la matriz de cobertura del historial. |

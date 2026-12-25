@@ -42,8 +42,8 @@ def test_se_reanuda_pidiendo_solo_lo_que_falta(tmp_path, monkeypatch, muestra):
             return "marginalpdbc_20251002.1", Respuesta("error", detalle="HTTP 500")
         return [("marginalpdbc_20251001", bien), ("marginalpdbc_20251002", mal)]
     monkeypatch.setitem(historial.TAREAS, "omie", tareas)
-    assert historial.descargar("omie", HOY) == 1
-    assert historial.descargar("omie", HOY) == 1
+    assert historial.descargar("omie", HOY) == {"marginalpdbc_20251002": "HTTP 500"}
+    assert historial.descargar("omie", HOY) == {"marginalpdbc_20251002": "HTTP 500"}
     assert sorted(pedidas) == ["bien", "mal", "mal"]
     assert Almacen(tmp_path, catalogo.FUENTES["omie"]).sin_fichero["marginalpdbc_20251002"]["detalle"] == "HTTP 500"
 
@@ -57,5 +57,5 @@ def test_deja_de_pedir_cuando_se_agota_el_limite(tmp_path, monkeypatch):
         pedidas.append(1)
         return "x.json", Respuesta("error", detalle="HTTP 429")
     monkeypatch.setitem(historial.TAREAS, "tiempo", lambda _hoy: [(str(n), rechazada) for n in range(20)])
-    assert historial.descargar("tiempo", HOY) == 20
+    assert len(historial.descargar("tiempo", HOY)) == 20
     assert len(pedidas) == historial.MAX_LIMITE

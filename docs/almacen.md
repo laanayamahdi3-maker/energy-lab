@@ -26,14 +26,19 @@ Los datos de Red Eléctrica siguen la misma estructura en `privado/datos/`, que 
 
 ## Previsiones del tiempo
 
-Tienen su propio formato, con lo que se preveía y desde cuándo se sabía:
+Hay dos clases, guardadas por separado:
+
+- `tiempo`: lo que se preveía 2 días antes, desde marzo de 2024. La hora de emisión es inferida.
+- `pronostico`: la previsión del momento, guardada cada día desde el 25 de diciembre de 2026. La emisión es la real y la disponibilidad es la hora de descarga. El original trae 4 días; al formato común pasan hoy y mañana.
+
+Las dos tienen su propio formato, con lo que se preveía y desde cuándo se sabía:
 
 | Campo | Significado |
 |---|---|
 | `valido_utc` | Hora que se predice |
 | `agregacion` | `instante` (viento) o `media de la hora anterior` (radiación) |
-| `emision_utc`, `emision_tipo` | Cuándo se hizo la previsión. Aquí es `inferida`: Open-Meteo no lo dice |
-| `disponible_utc` | Cuándo se pudo consultar, contando 6 horas desde la emisión |
+| `emision_utc`, `emision_tipo` | Cuándo se hizo la previsión. `inferida` en `tiempo`, porque Open-Meteo no lo dice, y `real` en `pronostico` |
+| `disponible_utc` | Cuándo se pudo consultar: 6 horas después de la emisión en `tiempo`; la hora de descarga en `pronostico` |
 | `horizonte_h` | Con cuánta antelación, en horas |
 | `modelo`, `punto`, `variable`, `valor`, `unidad` | Qué se predice, dónde y cuánto |
 | `apto_backtesting` | `sí` si estaba disponible antes de cerrar el mercado diario (las 12:00 del día anterior) |

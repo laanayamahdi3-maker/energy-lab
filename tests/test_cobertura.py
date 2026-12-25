@@ -98,3 +98,13 @@ def test_sin_descargas_todo_es_error_de_descarga(tmp_path):
 
 def test_tramos():
     assert principal.tramos([date(2024, 1, 3), date(2024, 1, 1), date(2024, 1, 2), date(2024, 1, 7)]) == "2024-01-01 a 2024-01-03, 2024-01-07"
+
+
+def test_dias_sin_prevision_del_momento(tmp_path):
+    almacenes = {n: Almacen(tmp_path, catalogo.FUENTES[n]) for n in ("omie", "gas", "tiempo", "pronostico")}
+    a = almacenes["pronostico"]
+    a.manifiesto = [{"clave": d, "estado": "aceptado", "descargado_utc": f"{d}T08:52:00Z"} for d in ("2026-12-20", "2026-12-22")]
+    a.sin_fichero = {"2026-12-23": {"estado": "error", "detalle": "HTTP 429"}}
+    celdas = principal.matriz(almacenes, HOY)
+    assert [celdas["Open-Meteo", "Previsión del momento", date(2026, 12, d)].estado for d in range(20, 25)] == [
+        "disponible", "ausente", "disponible", "error de descarga", "no publicada"]

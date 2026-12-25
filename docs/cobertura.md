@@ -8,8 +8,8 @@ Este fichero lo crea `cobertura.py`; no lo edites a mano.
 
 | Fuente | Serie | Días | Disponible | Incompleta | Vacía | Ausente | No publicada |
 |---|---|---|---|---|---|---|---|
-| MIBGAS | Gas, precio medio diario | 1090 | 1089 | – | – | – | 1 |
-| OMIE | Mercado continuo | 1090 | 1087 | – | – | 2 | 1 |
+| MIBGAS | Gas, precio medio diario | 1090 | 1090 | – | – | – | – |
+| OMIE | Mercado continuo | 1090 | 1088 | – | – | 1 | 1 |
 | OMIE | Mercado diario | 1090 | 1090 | – | – | – | – |
 | OMIE | Subasta intradiaria 1 | 1090 | 1025 | – | 62 | 2 | 1 |
 | OMIE | Subasta intradiaria 2 | 1090 | 1076 | – | 13 | – | 1 |
@@ -17,6 +17,7 @@ Este fichero lo crea `cobertura.py`; no lo edites a mano.
 | OMIE | Subasta intradiaria 4 | 165 | 164 | – | 1 | – | – |
 | OMIE | Subasta intradiaria 5 | 165 | 164 | – | 1 | – | – |
 | OMIE | Subasta intradiaria 6 | 165 | 165 | – | – | – | – |
+| Open-Meteo | Previsión del momento | 1 | 1 | – | – | – | – |
 | Open-Meteo | Radiación solar, 2 días antes | 1029 | 1022 | 1 | – | 6 | – |
 | Open-Meteo | Viento, 2 días antes | 1029 | 1022 | 1 | – | 6 | – |
 
@@ -24,8 +25,7 @@ Este fichero lo crea `cobertura.py`; no lo edites a mano.
 
 | Fuente | Serie | Estado | Días | Nota |
 |---|---|---|---|---|
-| MIBGAS | Gas, precio medio diario | no publicada | 2026-12-25 |  |
-| OMIE | Mercado continuo | ausente | 2025-04-29, 2026-12-24 |  |
+| OMIE | Mercado continuo | ausente | 2025-04-29 |  |
 | OMIE | Mercado continuo | no publicada | 2026-12-25 |  |
 | OMIE | Mercado diario | disponible, corregido | 2025-11-27 | versión 2: OMIE lo corrigió |
 | OMIE | Mercado diario | disponible, corregido | 2025-10-30 | versión 3: OMIE lo corrigió |

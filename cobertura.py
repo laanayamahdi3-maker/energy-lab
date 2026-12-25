@@ -40,8 +40,8 @@ def matriz(almacenes, hoy):
         previstas += [(f"Subasta intradiaria {s}", f"marginalpibc_{dia:%Y%m%d}{s:02d}", s) for s in sesiones(dia)]
         for serie, clave, sesion in previstas:
             entrada, contenido, falta = abrir("omie", clave)
-            if falta:
-                celda = falta(dia)
+            if falta:  # todo menos el mercado diario puede salir al día siguiente
+                celda = falta(dia if sesion == 0 else dia + timedelta(days=1))
             else:
                 celda = c.continuo(contenido, dia) if sesion is None else c.subasta(entrada["nombre"], contenido, dia, sesion)
                 version = entrada["nombre"].rsplit(".", 1)[-1]
@@ -65,6 +65,14 @@ def matriz(almacenes, hoy):
                   else c.tiempo(contenido, PUNTOS, VARIABLES, dias(desde, hasta)))
         for (dia, v), celda in nuevas.items():
             celdas["Open-Meteo", NOMBRES_TIEMPO[v], dia] = celda
+
+    if vigentes.get("pronostico"):
+        capturas = [date.fromisoformat(e["descargado_utc"][:10]) for e in vigentes["pronostico"].values()]
+        for dia in dias(min(capturas), hoy):
+            fallo = almacenes["pronostico"].sin_fichero.get(str(dia))
+            celdas["Open-Meteo", "Previsión del momento", dia] = (
+                c.Celda("disponible", 1, 1) if dia in capturas else
+                c.sin_fichero("error", fallo["detalle"], dia, hoy) if fallo else c.sin_fichero("no_existe", "", dia, hoy))
     return celdas
 
 
@@ -105,8 +113,9 @@ def resumen(celdas, hoy):
     return "\n".join(lineas) + "\n"
 
 
-def main():
-    almacenes = {n: almacen(n) for n in ("omie", "gas", "tiempo")}
+def crear():
+    """Escribe la matriz y devuelve el resumen."""
+    almacenes = {n: almacen(n) for n in ("omie", "gas", "tiempo", "pronostico")}
     # El día de la última descarga, para que repetirlo dé siempre lo mismo
     hoy = date.fromisoformat(max(
         momento for a in almacenes.values()
@@ -117,8 +126,8 @@ def main():
     Path("datos/cobertura/historial.csv").write_text(c.a_csv(celdas), encoding="utf-8")
     texto = resumen(celdas, hoy)
     Path("docs/cobertura.md").write_text(texto, encoding="utf-8")
-    print(texto)
+    return texto
 
 
 if __name__ == "__main__":
-    main()
+    print(crear())

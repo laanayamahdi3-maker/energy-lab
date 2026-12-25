@@ -73,7 +73,7 @@ class Prevision:
     agregacion: str  # "instante" o "media de la hora anterior"
     emision_utc: datetime
     emision_tipo: str  # "real" o "inferida"
-    disponible_utc: datetime  # estimación prudente de cuándo se pudo consultar
+    disponible_utc: datetime  # hora real de descarga, o estimación prudente si es inferida
     horizonte_h: int
     modelo: str
     punto: str

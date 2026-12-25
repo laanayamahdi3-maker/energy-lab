@@ -13,8 +13,9 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
 
 from catalogo import almacen, guardar_original
+from comun.esquema import ErrorDatos
 from fuentes import gas, omie, tiempo
-from fuentes.descarga import Respuesta
+from fuentes.descarga import LIMITE, Respuesta
 
 INICIO = date(2024, 1, 1)
 INICIO_TIEMPO = date(2024, 3, 1)  # antes no hay previsiones con 2 días de antelación
@@ -68,13 +69,14 @@ MAX_LIMITE = 5  # tras tantos rechazos seguidos por límite de uso, deja de pedi
 PAUSA = {"omie": 0, "gas": 0, "tiempo": 4}  # segundos entre peticiones
 
 
-def descargar(fuente, hoy):
+def descargar(fuente, hoy, repetir=lambda clave: False):
+    """Pide lo que falta y, además, lo ya guardado que diga «repetir». Devuelve {clave: motivo} de lo que falló."""
     a, cuenta = almacen(fuente), Counter()
     hechas = a.vigentes()
-    pendientes = [t for t in TAREAS[fuente](hoy) if t[0] not in hechas]
-    print(f"{fuente}: faltan {len(pendientes)}", flush=True)
+    pendientes = [t for t in TAREAS[fuente](hoy) if t[0] not in hechas or repetir(t[0])]
+    print(f"{fuente}: {len(pendientes)} por consultar", flush=True)
 
-    seguidos = 0
+    seguidos, fallidas = 0, {}
 
     def hacer(tarea):
         nonlocal seguidos
@@ -82,7 +84,7 @@ def descargar(fuente, hoy):
             nombre, r = "", Respuesta("error", detalle="sin pedir: límite de uso agotado")
         else:
             nombre, r = tarea[1]()
-            seguidos = seguidos + 1 if r.detalle == "HTTP 429" else 0
+            seguidos = seguidos + 1 if r.detalle.startswith(LIMITE) else 0
             time.sleep(PAUSA[fuente])
         return tarea[0], nombre, r, datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
@@ -90,17 +92,23 @@ def descargar(fuente, hoy):
         for i in range(0, len(pendientes), LOTE):
             for clave, nombre, r, momento in grupo.map(hacer, pendientes[i:i + LOTE]):
                 if r.estado == "ok":
-                    cuenta[guardar_original(a, fuente, clave, nombre, r.contenido, momento)] += 1
-                    a.sin_fichero.pop(clave, None)
-                else:
-                    cuenta[r.estado] += 1
+                    try:
+                        cuenta[guardar_original(a, fuente, clave, nombre, r.contenido, momento)] += 1
+                        a.sin_fichero.pop(clave, None)
+                        continue
+                    except ErrorDatos as e:  # ni siquiera es un fichero de esa fuente
+                        r = Respuesta("error", detalle=str(e))
+                cuenta[r.estado] += 1
+                if r.estado == "error":
+                    fallidas[clave] = r.detalle
+                if clave not in hechas:  # si ya hay uno bueno, sigue valiendo
                     a.sin_fichero[clave] = {"clave": clave, "estado": r.estado, "detalle": r.detalle, "consultado_utc": momento}
             a.cerrar()  # cada lote queda guardado
             print(f"{fuente}: {i + len(pendientes[i:i + LOTE])}/{len(pendientes)} {dict(cuenta)}", flush=True)
-    return cuenta["error"]
+    return fallidas
 
 
 if __name__ == "__main__":
-    errores = sum(descargar(f, date.today()) for f in sys.argv[1:] or TAREAS)
+    errores = sum(len(descargar(f, date.today())) for f in sys.argv[1:] or TAREAS)
     print(f"errores: {errores}")
     sys.exit(1 if errores else 0)

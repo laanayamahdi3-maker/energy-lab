@@ -5,6 +5,9 @@ from dataclasses import dataclass
 
 import requests
 
+LIMITE = "HTTP 429"
+LIMITE_DIARIO = f"{LIMITE}: límite diario agotado"
+
 AGENTE = "energy-lab (uso educativo)"
 
 
@@ -32,5 +35,7 @@ def pedir(url, params=None, intentos=4, espera=3, sesion=requests):
             return Respuesta("no_existe")
         detalle = f"HTTP {r.status_code}"
         if r.status_code == 429:  # límite de uso: insistir enseguida no sirve
+            if "daily" in r.text.lower():
+                detalle = LIMITE_DIARIO
             break
     return Respuesta("error", detalle=detalle)

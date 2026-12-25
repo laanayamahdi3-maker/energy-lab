@@ -42,9 +42,10 @@ FUENTES = {
                   contar=lambda filas: len({f.fecha_mercado for f in filas})),
     "gas": Fuente("gas", gas.leer, lambda f: f"diario/{f.fecha_mercado:%Y}"),
     "tiempo": Fuente("tiempo", tiempo.leer, lambda f: f"prevision/{f.valido_utc:%Y-%m}", _esencia_tiempo),
+    "pronostico": Fuente("pronostico", tiempo.leer_ahora, lambda f: f"captura/{f.disponible_utc:%Y-%m}", _esencia_tiempo),
 }
 # Red Eléctrica: privada hasta que aclaren si se puede publicar una copia
-RAICES = {"omie": PUBLICO, "ree": PRIVADO, "gas": PUBLICO, "tiempo": PUBLICO}
+RAICES = {"omie": PUBLICO, "ree": PRIVADO, "gas": PUBLICO, "tiempo": PUBLICO, "pronostico": PUBLICO}
 
 
 def almacen(nombre, raices=RAICES):
@@ -67,6 +68,8 @@ def guardar_original(a, fuente, clave, nombre, contenido, momento):
     if fuente == "tiempo":
         desde, hasta = (datetime.fromisoformat(x) for x in Path(nombre).stem.split("_"))
         return a.guardar(clave, nombre, contenido, momento, direccion(f_tiempo.peticion(desde.date(), hasta.date())))
+    if fuente == "pronostico":
+        return a.guardar(clave, nombre, contenido, momento, direccion(f_tiempo.peticion_ahora()))
     url = direccion(f_gas.peticion(clave))
     resultado = a.guardar(clave, f"indices_{clave}.csv", gas.hoja(contenido), momento, url)
     a.archivar(f"excel/{clave}", f"excel/MIBGAS_Data_{clave}_{momento[:7]}.xlsx", contenido, momento, url)  # uno al mes
