@@ -9,11 +9,11 @@ Laboratorio para aprender sobre el mercado eléctrico español con datos públic
 | 1. Base: esquema temporal y tests | Hecho |
 | 2. Prueba por fuente y [matriz de cobertura](docs/cobertura.md) | Hecho |
 | 3. [Originales, manifiesto y normalización](docs/almacen.md) | Hecho |
-| 4. Historial completo desde enero de 2024 | OMIE y gas, hechos; previsiones, a medias; Red Eléctrica, en espera |
+| 4. Historial completo desde enero de 2024 | OMIE, gas y previsiones, hechos; Red Eléctrica, en espera |
 | 5. Actualización diaria y revisión mensual | Pendiente |
 | 6. Página de estado de los datos | Pendiente |
 
-Todavía no se descarga nada automáticamente. El historial está en `datos/` y llega hasta el 24 de diciembre de 2026. Qué días faltan se ve en la [matriz de cobertura](docs/cobertura.md).
+Todavía no se descarga nada automáticamente. El historial está en `datos/` y llega hasta el 25 de diciembre de 2026. Qué días faltan se ve en la [matriz de cobertura](docs/cobertura.md).
 
 ## Qué hay en cada carpeta
 

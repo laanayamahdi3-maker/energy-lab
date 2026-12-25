@@ -1088,6 +1088,7 @@ MIBGAS,"Gas, precio medio diario",2026-12-21,disponible,1,1,
 MIBGAS,"Gas, precio medio diario",2026-12-22,disponible,1,1,
 MIBGAS,"Gas, precio medio diario",2026-12-23,disponible,1,1,
 MIBGAS,"Gas, precio medio diario",2026-12-24,disponible,1,1,
+MIBGAS,"Gas, precio medio diario",2026-12-25,no publicada,0,1,
 OMIE,Mercado continuo,2024-01-01,disponible,24,24,
 OMIE,Mercado continuo,2024-01-02,disponible,24,24,
 OMIE,Mercado continuo,2024-01-03,disponible,24,24,
@@ -2176,7 +2177,8 @@ OMIE,Mercado continuo,2026-12-20,disponible,96,96,
 OMIE,Mercado continuo,2026-12-21,disponible,96,96,
 OMIE,Mercado continuo,2026-12-22,disponible,96,96,
 OMIE,Mercado continuo,2026-12-23,disponible,96,96,
-OMIE,Mercado continuo,2026-12-24,no publicada,0,0,
+OMIE,Mercado continuo,2026-12-24,ausente,0,0,
+OMIE,Mercado continuo,2026-12-25,no publicada,0,0,
 OMIE,Mercado diario,2024-01-01,disponible,24,24,
 OMIE,Mercado diario,2024-01-02,disponible,24,24,
 OMIE,Mercado diario,2024-01-03,disponible,24,24,
@@ -3266,6 +3268,7 @@ OMIE,Mercado diario,2026-12-21,disponible,96,96,
 OMIE,Mercado diario,2026-12-22,disponible,96,96,
 OMIE,Mercado diario,2026-12-23,disponible,96,96,
 OMIE,Mercado diario,2026-12-24,disponible,96,96,
+OMIE,Mercado diario,2026-12-25,disponible,96,96,
 OMIE,Subasta intradiaria 1,2024-01-01,disponible,24,24,
 OMIE,Subasta intradiaria 1,2024-01-02,disponible,24,24,
 OMIE,Subasta intradiaria 1,2024-01-03,disponible,24,24,
@@ -4354,7 +4357,8 @@ OMIE,Subasta intradiaria 1,2026-12-20,disponible,96,96,
 OMIE,Subasta intradiaria 1,2026-12-21,disponible,96,96,
 OMIE,Subasta intradiaria 1,2026-12-22,disponible,96,96,
 OMIE,Subasta intradiaria 1,2026-12-23,disponible,96,96,
-OMIE,Subasta intradiaria 1,2026-12-24,no publicada,0,0,
+OMIE,Subasta intradiaria 1,2026-12-24,disponible,96,96,
+OMIE,Subasta intradiaria 1,2026-12-25,no publicada,0,0,
 OMIE,Subasta intradiaria 2,2024-01-01,disponible,28,28,
 OMIE,Subasta intradiaria 2,2024-01-02,disponible,28,28,
 OMIE,Subasta intradiaria 2,2024-01-03,disponible,28,28,
@@ -5443,7 +5447,8 @@ OMIE,Subasta intradiaria 2,2026-12-20,disponible,96,96,
 OMIE,Subasta intradiaria 2,2026-12-21,disponible,96,96,
 OMIE,Subasta intradiaria 2,2026-12-22,disponible,96,96,
 OMIE,Subasta intradiaria 2,2026-12-23,disponible,96,96,
-OMIE,Subasta intradiaria 2,2026-12-24,no publicada,0,0,
+OMIE,Subasta intradiaria 2,2026-12-24,disponible,96,96,
+OMIE,Subasta intradiaria 2,2026-12-25,no publicada,0,0,
 OMIE,Subasta intradiaria 3,2024-01-01,disponible,24,24,
 OMIE,Subasta intradiaria 3,2024-01-02,disponible,24,24,
 OMIE,Subasta intradiaria 3,2024-01-03,disponible,24,24,
@@ -6532,7 +6537,8 @@ OMIE,Subasta intradiaria 3,2026-12-20,disponible,48,48,
 OMIE,Subasta intradiaria 3,2026-12-21,disponible,48,48,
 OMIE,Subasta intradiaria 3,2026-12-22,disponible,48,48,
 OMIE,Subasta intradiaria 3,2026-12-23,disponible,48,48,
-OMIE,Subasta intradiaria 3,2026-12-24,no publicada,0,0,
+OMIE,Subasta intradiaria 3,2026-12-24,disponible,48,48,
+OMIE,Subasta intradiaria 3,2026-12-25,no publicada,0,0,
 OMIE,Subasta intradiaria 4,2024-01-01,disponible,20,20,
 OMIE,Subasta intradiaria 4,2024-01-02,disponible,20,20,
 OMIE,Subasta intradiaria 4,2024-01-03,disponible,20,20,
@@ -7073,22 +7079,22 @@ Open-Meteo,"Radiación solar, 2 días antes",2024-04-11,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2024-04-12,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2024-04-13,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2024-04-14,disponible,240,240,
-Open-Meteo,"Radiación solar, 2 días antes",2024-04-15,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-04-16,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-04-17,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-04-18,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-04-19,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-04-20,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-04-21,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-04-22,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-04-23,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-04-24,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-04-25,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-04-26,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-04-27,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-04-28,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-04-29,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-04-30,error de descarga,0,0,HTTP 429
+Open-Meteo,"Radiación solar, 2 días antes",2024-04-15,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-04-16,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-04-17,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-04-18,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-04-19,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-04-20,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-04-21,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-04-22,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-04-23,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-04-24,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-04-25,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-04-26,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-04-27,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-04-28,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-04-29,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-04-30,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2024-05-01,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2024-05-02,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2024-05-03,disponible,240,240,
@@ -7120,36 +7126,36 @@ Open-Meteo,"Radiación solar, 2 días antes",2024-05-28,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2024-05-29,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2024-05-30,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2024-05-31,disponible,240,240,
-Open-Meteo,"Radiación solar, 2 días antes",2024-06-01,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-06-02,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-06-03,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-06-04,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-06-05,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-06-06,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-06-07,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-06-08,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-06-09,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-06-10,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-06-11,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-06-12,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-06-13,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-06-14,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-06-15,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-06-16,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-06-17,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-06-18,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-06-19,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-06-20,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-06-21,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-06-22,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-06-23,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-06-24,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-06-25,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-06-26,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-06-27,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-06-28,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-06-29,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-06-30,error de descarga,0,0,HTTP 429
+Open-Meteo,"Radiación solar, 2 días antes",2024-06-01,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-06-02,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-06-03,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-06-04,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-06-05,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-06-06,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-06-07,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-06-08,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-06-09,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-06-10,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-06-11,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-06-12,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-06-13,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-06-14,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-06-15,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-06-16,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-06-17,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-06-18,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-06-19,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-06-20,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-06-21,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-06-22,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-06-23,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-06-24,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-06-25,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-06-26,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-06-27,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-06-28,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-06-29,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-06-30,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2024-07-01,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2024-07-02,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2024-07-03,disponible,240,240,
@@ -7240,8 +7246,8 @@ Open-Meteo,"Radiación solar, 2 días antes",2024-09-25,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2024-09-26,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2024-09-27,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2024-09-28,disponible,240,240,
-Open-Meteo,"Radiación solar, 2 días antes",2024-09-29,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-09-30,error de descarga,0,0,HTTP 429
+Open-Meteo,"Radiación solar, 2 días antes",2024-09-29,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-09-30,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2024-10-01,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2024-10-02,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2024-10-03,disponible,240,240,
@@ -7287,50 +7293,50 @@ Open-Meteo,"Radiación solar, 2 días antes",2024-11-11,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2024-11-12,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2024-11-13,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2024-11-14,disponible,240,240,
-Open-Meteo,"Radiación solar, 2 días antes",2024-11-15,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-11-16,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-11-17,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-11-18,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-11-19,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-11-20,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-11-21,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-11-22,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-11-23,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-11-24,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-11-25,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-11-26,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-11-27,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-11-28,error de descarga,0,0,HTTP 429
+Open-Meteo,"Radiación solar, 2 días antes",2024-11-15,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-11-16,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-11-17,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-11-18,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-11-19,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-11-20,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-11-21,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-11-22,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-11-23,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-11-24,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-11-25,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-11-26,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-11-27,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-11-28,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2024-11-29,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2024-11-30,disponible,240,240,
-Open-Meteo,"Radiación solar, 2 días antes",2024-12-01,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-12-02,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-12-03,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-12-04,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-12-05,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-12-06,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-12-07,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-12-08,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-12-09,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-12-10,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-12-11,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-12-12,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-12-13,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-12-14,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-12-15,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-12-16,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-12-17,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-12-18,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-12-19,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-12-20,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-12-21,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-12-22,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-12-23,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-12-24,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-12-25,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-12-26,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-12-27,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2024-12-28,error de descarga,0,0,HTTP 429
+Open-Meteo,"Radiación solar, 2 días antes",2024-12-01,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-12-02,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-12-03,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-12-04,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-12-05,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-12-06,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-12-07,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-12-08,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-12-09,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-12-10,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-12-11,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-12-12,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-12-13,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-12-14,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-12-15,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-12-16,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-12-17,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-12-18,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-12-19,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-12-20,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-12-21,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-12-22,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-12-23,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-12-24,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-12-25,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-12-26,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-12-27,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2024-12-28,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2024-12-29,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2024-12-30,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2024-12-31,disponible,240,240,
@@ -7348,51 +7354,51 @@ Open-Meteo,"Radiación solar, 2 días antes",2025-01-11,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2025-01-12,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2025-01-13,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2025-01-14,disponible,240,240,
-Open-Meteo,"Radiación solar, 2 días antes",2025-01-15,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-01-16,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-01-17,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-01-18,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-01-19,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-01-20,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-01-21,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-01-22,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-01-23,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-01-24,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-01-25,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-01-26,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-01-27,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-01-28,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-01-29,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-01-30,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-01-31,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-02-01,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-02-02,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-02-03,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-02-04,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-02-05,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-02-06,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-02-07,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-02-08,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-02-09,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-02-10,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-02-11,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-02-12,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-02-13,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-02-14,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-02-15,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-02-16,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-02-17,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-02-18,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-02-19,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-02-20,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-02-21,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-02-22,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-02-23,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-02-24,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-02-25,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-02-26,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-02-27,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-02-28,error de descarga,0,0,HTTP 429
+Open-Meteo,"Radiación solar, 2 días antes",2025-01-15,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-01-16,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-01-17,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-01-18,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-01-19,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-01-20,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-01-21,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-01-22,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-01-23,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-01-24,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-01-25,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-01-26,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-01-27,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-01-28,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-01-29,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-01-30,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-01-31,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-02-01,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-02-02,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-02-03,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-02-04,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-02-05,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-02-06,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-02-07,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-02-08,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-02-09,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-02-10,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-02-11,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-02-12,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-02-13,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-02-14,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-02-15,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-02-16,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-02-17,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-02-18,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-02-19,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-02-20,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-02-21,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-02-22,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-02-23,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-02-24,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-02-25,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-02-26,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-02-27,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-02-28,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2025-03-01,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2025-03-02,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2025-03-03,disponible,240,240,
@@ -7438,22 +7444,22 @@ Open-Meteo,"Radiación solar, 2 días antes",2025-04-11,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2025-04-12,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2025-04-13,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2025-04-14,disponible,240,240,
-Open-Meteo,"Radiación solar, 2 días antes",2025-04-15,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-04-16,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-04-17,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-04-18,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-04-19,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-04-20,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-04-21,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-04-22,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-04-23,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-04-24,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-04-25,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-04-26,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-04-27,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-04-28,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-04-29,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-04-30,error de descarga,0,0,HTTP 429
+Open-Meteo,"Radiación solar, 2 días antes",2025-04-15,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-04-16,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-04-17,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-04-18,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-04-19,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-04-20,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-04-21,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-04-22,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-04-23,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-04-24,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-04-25,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-04-26,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-04-27,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-04-28,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-04-29,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-04-30,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2025-05-01,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2025-05-02,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2025-05-03,disponible,240,240,
@@ -7468,37 +7474,37 @@ Open-Meteo,"Radiación solar, 2 días antes",2025-05-11,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2025-05-12,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2025-05-13,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2025-05-14,disponible,240,240,
-Open-Meteo,"Radiación solar, 2 días antes",2025-05-15,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-05-16,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-05-17,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-05-18,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-05-19,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-05-20,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-05-21,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-05-22,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-05-23,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-05-24,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-05-25,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-05-26,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-05-27,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-05-28,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-05-29,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-05-30,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-05-31,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-06-01,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-06-02,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-06-03,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-06-04,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-06-05,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-06-06,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-06-07,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-06-08,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-06-09,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-06-10,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-06-11,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-06-12,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-06-13,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-06-14,error de descarga,0,0,HTTP 429
+Open-Meteo,"Radiación solar, 2 días antes",2025-05-15,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-05-16,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-05-17,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-05-18,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-05-19,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-05-20,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-05-21,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-05-22,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-05-23,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-05-24,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-05-25,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-05-26,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-05-27,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-05-28,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-05-29,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-05-30,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-05-31,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-06-01,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-06-02,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-06-03,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-06-04,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-06-05,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-06-06,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-06-07,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-06-08,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-06-09,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-06-10,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-06-11,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-06-12,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-06-13,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-06-14,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2025-06-15,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2025-06-16,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2025-06-17,disponible,240,240,
@@ -7529,51 +7535,51 @@ Open-Meteo,"Radiación solar, 2 días antes",2025-07-11,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2025-07-12,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2025-07-13,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2025-07-14,disponible,240,240,
-Open-Meteo,"Radiación solar, 2 días antes",2025-07-15,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-07-16,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-07-17,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-07-18,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-07-19,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-07-20,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-07-21,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-07-22,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-07-23,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-07-24,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-07-25,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-07-26,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-07-27,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-07-28,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-07-29,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-07-30,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-07-31,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-08-01,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-08-02,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-08-03,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-08-04,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-08-05,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-08-06,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-08-07,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-08-08,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-08-09,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-08-10,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-08-11,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-08-12,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-08-13,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-08-14,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-08-15,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-08-16,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-08-17,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-08-18,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-08-19,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-08-20,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-08-21,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-08-22,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-08-23,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-08-24,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-08-25,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-08-26,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-08-27,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-08-28,error de descarga,0,0,HTTP 429
+Open-Meteo,"Radiación solar, 2 días antes",2025-07-15,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-07-16,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-07-17,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-07-18,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-07-19,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-07-20,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-07-21,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-07-22,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-07-23,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-07-24,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-07-25,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-07-26,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-07-27,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-07-28,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-07-29,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-07-30,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-07-31,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-08-01,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-08-02,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-08-03,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-08-04,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-08-05,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-08-06,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-08-07,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-08-08,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-08-09,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-08-10,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-08-11,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-08-12,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-08-13,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-08-14,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-08-15,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-08-16,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-08-17,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-08-18,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-08-19,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-08-20,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-08-21,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-08-22,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-08-23,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-08-24,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-08-25,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-08-26,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-08-27,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-08-28,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2025-08-29,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2025-08-30,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2025-08-31,disponible,240,240,
@@ -7591,22 +7597,22 @@ Open-Meteo,"Radiación solar, 2 días antes",2025-09-11,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2025-09-12,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2025-09-13,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2025-09-14,disponible,240,240,
-Open-Meteo,"Radiación solar, 2 días antes",2025-09-15,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-09-16,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-09-17,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-09-18,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-09-19,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-09-20,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-09-21,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-09-22,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-09-23,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-09-24,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-09-25,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-09-26,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-09-27,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-09-28,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-09-29,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-09-30,error de descarga,0,0,HTTP 429
+Open-Meteo,"Radiación solar, 2 días antes",2025-09-15,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-09-16,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-09-17,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-09-18,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-09-19,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-09-20,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-09-21,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-09-22,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-09-23,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-09-24,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-09-25,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-09-26,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-09-27,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-09-28,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-09-29,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-09-30,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2025-10-01,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2025-10-02,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2025-10-03,disponible,240,240,
@@ -7666,8 +7672,8 @@ Open-Meteo,"Radiación solar, 2 días antes",2025-11-25,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2025-11-26,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2025-11-27,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2025-11-28,disponible,240,240,
-Open-Meteo,"Radiación solar, 2 días antes",2025-11-29,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-11-30,error de descarga,0,0,HTTP 429
+Open-Meteo,"Radiación solar, 2 días antes",2025-11-29,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-11-30,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2025-12-01,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2025-12-02,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2025-12-03,disponible,240,240,
@@ -7682,23 +7688,23 @@ Open-Meteo,"Radiación solar, 2 días antes",2025-12-11,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2025-12-12,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2025-12-13,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2025-12-14,disponible,240,240,
-Open-Meteo,"Radiación solar, 2 días antes",2025-12-15,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-12-16,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-12-17,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-12-18,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-12-19,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-12-20,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-12-21,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-12-22,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-12-23,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-12-24,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-12-25,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-12-26,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-12-27,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-12-28,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-12-29,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-12-30,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2025-12-31,error de descarga,0,0,HTTP 429
+Open-Meteo,"Radiación solar, 2 días antes",2025-12-15,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-12-16,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-12-17,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-12-18,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-12-19,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-12-20,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-12-21,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-12-22,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-12-23,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-12-24,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-12-25,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-12-26,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-12-27,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-12-28,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-12-29,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-12-30,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2025-12-31,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2026-01-01,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2026-01-02,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2026-01-03,disponible,240,240,
@@ -7727,82 +7733,82 @@ Open-Meteo,"Radiación solar, 2 días antes",2026-01-25,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2026-01-26,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2026-01-27,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2026-01-28,disponible,240,240,
-Open-Meteo,"Radiación solar, 2 días antes",2026-01-29,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-01-30,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-01-31,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-02-01,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-02-02,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-02-03,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-02-04,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-02-05,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-02-06,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-02-07,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-02-08,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-02-09,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-02-10,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-02-11,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-02-12,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-02-13,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-02-14,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-02-15,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-02-16,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-02-17,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-02-18,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-02-19,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-02-20,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-02-21,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-02-22,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-02-23,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-02-24,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-02-25,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-02-26,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-02-27,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-02-28,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-03-01,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-03-02,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-03-03,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-03-04,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-03-05,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-03-06,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-03-07,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-03-08,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-03-09,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-03-10,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-03-11,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-03-12,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-03-13,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-03-14,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-03-15,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-03-16,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-03-17,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-03-18,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-03-19,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-03-20,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-03-21,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-03-22,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-03-23,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-03-24,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-03-25,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-03-26,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-03-27,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-03-28,error de descarga,0,0,HTTP 429
+Open-Meteo,"Radiación solar, 2 días antes",2026-01-29,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-01-30,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-01-31,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-02-01,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-02-02,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-02-03,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-02-04,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-02-05,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-02-06,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-02-07,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-02-08,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-02-09,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-02-10,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-02-11,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-02-12,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-02-13,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-02-14,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-02-15,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-02-16,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-02-17,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-02-18,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-02-19,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-02-20,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-02-21,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-02-22,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-02-23,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-02-24,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-02-25,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-02-26,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-02-27,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-02-28,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-03-01,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-03-02,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-03-03,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-03-04,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-03-05,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-03-06,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-03-07,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-03-08,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-03-09,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-03-10,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-03-11,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-03-12,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-03-13,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-03-14,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-03-15,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-03-16,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-03-17,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-03-18,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-03-19,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-03-20,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-03-21,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-03-22,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-03-23,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-03-24,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-03-25,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-03-26,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-03-27,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-03-28,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2026-03-29,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2026-03-30,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2026-03-31,disponible,240,240,
-Open-Meteo,"Radiación solar, 2 días antes",2026-04-01,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-04-02,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-04-03,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-04-04,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-04-05,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-04-06,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-04-07,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-04-08,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-04-09,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-04-10,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-04-11,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-04-12,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-04-13,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-04-14,error de descarga,0,0,HTTP 429
+Open-Meteo,"Radiación solar, 2 días antes",2026-04-01,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-04-02,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-04-03,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-04-04,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-04-05,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-04-06,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-04-07,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-04-08,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-04-09,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-04-10,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-04-11,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-04-12,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-04-13,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-04-14,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2026-04-15,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2026-04-16,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2026-04-17,disponible,240,240,
@@ -7817,8 +7823,8 @@ Open-Meteo,"Radiación solar, 2 días antes",2026-04-25,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2026-04-26,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2026-04-27,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2026-04-28,disponible,240,240,
-Open-Meteo,"Radiación solar, 2 días antes",2026-04-29,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-04-30,error de descarga,0,0,HTTP 429
+Open-Meteo,"Radiación solar, 2 días antes",2026-04-29,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-04-30,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2026-05-01,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2026-05-02,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2026-05-03,disponible,240,240,
@@ -7847,9 +7853,9 @@ Open-Meteo,"Radiación solar, 2 días antes",2026-05-25,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2026-05-26,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2026-05-27,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2026-05-28,disponible,240,240,
-Open-Meteo,"Radiación solar, 2 días antes",2026-05-29,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-05-30,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-05-31,error de descarga,0,0,HTTP 429
+Open-Meteo,"Radiación solar, 2 días antes",2026-05-29,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-05-30,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-05-31,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2026-06-01,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2026-06-02,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2026-06-03,disponible,240,240,
@@ -7894,37 +7900,37 @@ Open-Meteo,"Radiación solar, 2 días antes",2026-07-11,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2026-07-12,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2026-07-13,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2026-07-14,disponible,240,240,
-Open-Meteo,"Radiación solar, 2 días antes",2026-07-15,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-07-16,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-07-17,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-07-18,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-07-19,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-07-20,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-07-21,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-07-22,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-07-23,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-07-24,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-07-25,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-07-26,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-07-27,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-07-28,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-07-29,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-07-30,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-07-31,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-08-01,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-08-02,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-08-03,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-08-04,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-08-05,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-08-06,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-08-07,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-08-08,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-08-09,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-08-10,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-08-11,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-08-12,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-08-13,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-08-14,error de descarga,0,0,HTTP 429
+Open-Meteo,"Radiación solar, 2 días antes",2026-07-15,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-07-16,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-07-17,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-07-18,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-07-19,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-07-20,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-07-21,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-07-22,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-07-23,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-07-24,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-07-25,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-07-26,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-07-27,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-07-28,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-07-29,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-07-30,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-07-31,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-08-01,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-08-02,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-08-03,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-08-04,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-08-05,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-08-06,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-08-07,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-08-08,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-08-09,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-08-10,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-08-11,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-08-12,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-08-13,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-08-14,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2026-08-15,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2026-08-16,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2026-08-17,disponible,240,240,
@@ -7939,9 +7945,9 @@ Open-Meteo,"Radiación solar, 2 días antes",2026-08-25,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2026-08-26,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2026-08-27,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2026-08-28,disponible,240,240,
-Open-Meteo,"Radiación solar, 2 días antes",2026-08-29,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-08-30,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-08-31,error de descarga,0,0,HTTP 429
+Open-Meteo,"Radiación solar, 2 días antes",2026-08-29,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-08-30,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-08-31,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2026-09-01,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2026-09-02,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2026-09-03,disponible,240,240,
@@ -7956,22 +7962,22 @@ Open-Meteo,"Radiación solar, 2 días antes",2026-09-11,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2026-09-12,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2026-09-13,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2026-09-14,disponible,240,240,
-Open-Meteo,"Radiación solar, 2 días antes",2026-09-15,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-09-16,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-09-17,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-09-18,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-09-19,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-09-20,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-09-21,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-09-22,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-09-23,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-09-24,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-09-25,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-09-26,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-09-27,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-09-28,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-09-29,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-09-30,error de descarga,0,0,HTTP 429
+Open-Meteo,"Radiación solar, 2 días antes",2026-09-15,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-09-16,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-09-17,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-09-18,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-09-19,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-09-20,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-09-21,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-09-22,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-09-23,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-09-24,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-09-25,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-09-26,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-09-27,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-09-28,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-09-29,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-09-30,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2026-10-01,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2026-10-02,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2026-10-03,disponible,240,240,
@@ -8000,39 +8006,39 @@ Open-Meteo,"Radiación solar, 2 días antes",2026-10-25,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2026-10-26,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2026-10-27,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2026-10-28,disponible,240,240,
-Open-Meteo,"Radiación solar, 2 días antes",2026-10-29,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-10-30,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-10-31,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-11-01,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-11-02,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-11-03,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-11-04,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-11-05,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-11-06,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-11-07,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-11-08,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-11-09,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-11-10,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-11-11,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-11-12,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-11-13,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-11-14,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-11-15,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-11-16,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-11-17,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-11-18,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-11-19,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-11-20,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-11-21,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-11-22,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-11-23,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-11-24,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-11-25,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-11-26,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-11-27,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-11-28,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-11-29,error de descarga,0,0,HTTP 429
-Open-Meteo,"Radiación solar, 2 días antes",2026-11-30,error de descarga,0,0,HTTP 429
+Open-Meteo,"Radiación solar, 2 días antes",2026-10-29,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-10-30,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-10-31,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-11-01,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-11-02,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-11-03,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-11-04,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-11-05,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-11-06,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-11-07,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-11-08,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-11-09,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-11-10,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-11-11,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-11-12,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-11-13,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-11-14,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-11-15,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-11-16,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-11-17,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-11-18,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-11-19,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-11-20,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-11-21,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-11-22,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-11-23,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-11-24,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-11-25,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-11-26,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-11-27,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-11-28,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-11-29,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-11-30,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2026-12-01,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2026-12-02,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2026-12-03,disponible,240,240,
@@ -8056,6 +8062,7 @@ Open-Meteo,"Radiación solar, 2 días antes",2026-12-20,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2026-12-21,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2026-12-22,disponible,240,240,
 Open-Meteo,"Radiación solar, 2 días antes",2026-12-23,disponible,240,240,
+Open-Meteo,"Radiación solar, 2 días antes",2026-12-24,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2024-03-01,ausente,0,240,
 Open-Meteo,"Viento, 2 días antes",2024-03-02,ausente,0,240,
 Open-Meteo,"Viento, 2 días antes",2024-03-03,ausente,0,240,
@@ -8101,22 +8108,22 @@ Open-Meteo,"Viento, 2 días antes",2024-04-11,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2024-04-12,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2024-04-13,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2024-04-14,disponible,240,240,
-Open-Meteo,"Viento, 2 días antes",2024-04-15,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-04-16,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-04-17,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-04-18,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-04-19,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-04-20,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-04-21,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-04-22,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-04-23,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-04-24,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-04-25,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-04-26,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-04-27,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-04-28,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-04-29,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-04-30,error de descarga,0,0,HTTP 429
+Open-Meteo,"Viento, 2 días antes",2024-04-15,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-04-16,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-04-17,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-04-18,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-04-19,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-04-20,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-04-21,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-04-22,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-04-23,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-04-24,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-04-25,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-04-26,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-04-27,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-04-28,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-04-29,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-04-30,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2024-05-01,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2024-05-02,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2024-05-03,disponible,240,240,
@@ -8148,36 +8155,36 @@ Open-Meteo,"Viento, 2 días antes",2024-05-28,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2024-05-29,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2024-05-30,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2024-05-31,disponible,240,240,
-Open-Meteo,"Viento, 2 días antes",2024-06-01,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-06-02,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-06-03,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-06-04,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-06-05,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-06-06,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-06-07,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-06-08,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-06-09,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-06-10,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-06-11,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-06-12,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-06-13,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-06-14,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-06-15,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-06-16,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-06-17,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-06-18,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-06-19,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-06-20,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-06-21,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-06-22,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-06-23,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-06-24,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-06-25,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-06-26,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-06-27,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-06-28,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-06-29,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-06-30,error de descarga,0,0,HTTP 429
+Open-Meteo,"Viento, 2 días antes",2024-06-01,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-06-02,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-06-03,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-06-04,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-06-05,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-06-06,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-06-07,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-06-08,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-06-09,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-06-10,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-06-11,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-06-12,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-06-13,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-06-14,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-06-15,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-06-16,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-06-17,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-06-18,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-06-19,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-06-20,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-06-21,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-06-22,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-06-23,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-06-24,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-06-25,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-06-26,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-06-27,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-06-28,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-06-29,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-06-30,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2024-07-01,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2024-07-02,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2024-07-03,disponible,240,240,
@@ -8268,8 +8275,8 @@ Open-Meteo,"Viento, 2 días antes",2024-09-25,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2024-09-26,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2024-09-27,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2024-09-28,disponible,240,240,
-Open-Meteo,"Viento, 2 días antes",2024-09-29,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-09-30,error de descarga,0,0,HTTP 429
+Open-Meteo,"Viento, 2 días antes",2024-09-29,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-09-30,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2024-10-01,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2024-10-02,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2024-10-03,disponible,240,240,
@@ -8315,50 +8322,50 @@ Open-Meteo,"Viento, 2 días antes",2024-11-11,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2024-11-12,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2024-11-13,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2024-11-14,disponible,240,240,
-Open-Meteo,"Viento, 2 días antes",2024-11-15,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-11-16,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-11-17,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-11-18,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-11-19,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-11-20,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-11-21,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-11-22,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-11-23,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-11-24,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-11-25,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-11-26,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-11-27,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-11-28,error de descarga,0,0,HTTP 429
+Open-Meteo,"Viento, 2 días antes",2024-11-15,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-11-16,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-11-17,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-11-18,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-11-19,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-11-20,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-11-21,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-11-22,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-11-23,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-11-24,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-11-25,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-11-26,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-11-27,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-11-28,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2024-11-29,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2024-11-30,disponible,240,240,
-Open-Meteo,"Viento, 2 días antes",2024-12-01,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-12-02,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-12-03,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-12-04,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-12-05,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-12-06,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-12-07,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-12-08,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-12-09,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-12-10,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-12-11,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-12-12,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-12-13,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-12-14,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-12-15,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-12-16,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-12-17,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-12-18,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-12-19,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-12-20,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-12-21,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-12-22,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-12-23,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-12-24,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-12-25,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-12-26,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-12-27,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2024-12-28,error de descarga,0,0,HTTP 429
+Open-Meteo,"Viento, 2 días antes",2024-12-01,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-12-02,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-12-03,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-12-04,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-12-05,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-12-06,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-12-07,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-12-08,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-12-09,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-12-10,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-12-11,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-12-12,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-12-13,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-12-14,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-12-15,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-12-16,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-12-17,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-12-18,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-12-19,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-12-20,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-12-21,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-12-22,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-12-23,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-12-24,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-12-25,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-12-26,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-12-27,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2024-12-28,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2024-12-29,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2024-12-30,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2024-12-31,disponible,240,240,
@@ -8376,51 +8383,51 @@ Open-Meteo,"Viento, 2 días antes",2025-01-11,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2025-01-12,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2025-01-13,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2025-01-14,disponible,240,240,
-Open-Meteo,"Viento, 2 días antes",2025-01-15,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-01-16,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-01-17,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-01-18,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-01-19,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-01-20,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-01-21,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-01-22,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-01-23,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-01-24,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-01-25,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-01-26,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-01-27,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-01-28,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-01-29,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-01-30,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-01-31,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-02-01,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-02-02,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-02-03,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-02-04,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-02-05,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-02-06,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-02-07,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-02-08,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-02-09,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-02-10,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-02-11,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-02-12,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-02-13,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-02-14,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-02-15,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-02-16,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-02-17,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-02-18,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-02-19,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-02-20,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-02-21,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-02-22,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-02-23,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-02-24,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-02-25,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-02-26,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-02-27,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-02-28,error de descarga,0,0,HTTP 429
+Open-Meteo,"Viento, 2 días antes",2025-01-15,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-01-16,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-01-17,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-01-18,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-01-19,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-01-20,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-01-21,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-01-22,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-01-23,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-01-24,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-01-25,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-01-26,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-01-27,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-01-28,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-01-29,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-01-30,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-01-31,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-02-01,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-02-02,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-02-03,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-02-04,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-02-05,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-02-06,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-02-07,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-02-08,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-02-09,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-02-10,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-02-11,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-02-12,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-02-13,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-02-14,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-02-15,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-02-16,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-02-17,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-02-18,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-02-19,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-02-20,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-02-21,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-02-22,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-02-23,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-02-24,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-02-25,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-02-26,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-02-27,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-02-28,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2025-03-01,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2025-03-02,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2025-03-03,disponible,240,240,
@@ -8466,22 +8473,22 @@ Open-Meteo,"Viento, 2 días antes",2025-04-11,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2025-04-12,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2025-04-13,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2025-04-14,disponible,240,240,
-Open-Meteo,"Viento, 2 días antes",2025-04-15,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-04-16,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-04-17,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-04-18,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-04-19,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-04-20,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-04-21,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-04-22,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-04-23,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-04-24,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-04-25,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-04-26,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-04-27,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-04-28,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-04-29,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-04-30,error de descarga,0,0,HTTP 429
+Open-Meteo,"Viento, 2 días antes",2025-04-15,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-04-16,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-04-17,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-04-18,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-04-19,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-04-20,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-04-21,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-04-22,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-04-23,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-04-24,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-04-25,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-04-26,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-04-27,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-04-28,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-04-29,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-04-30,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2025-05-01,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2025-05-02,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2025-05-03,disponible,240,240,
@@ -8496,37 +8503,37 @@ Open-Meteo,"Viento, 2 días antes",2025-05-11,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2025-05-12,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2025-05-13,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2025-05-14,disponible,240,240,
-Open-Meteo,"Viento, 2 días antes",2025-05-15,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-05-16,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-05-17,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-05-18,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-05-19,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-05-20,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-05-21,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-05-22,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-05-23,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-05-24,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-05-25,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-05-26,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-05-27,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-05-28,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-05-29,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-05-30,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-05-31,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-06-01,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-06-02,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-06-03,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-06-04,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-06-05,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-06-06,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-06-07,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-06-08,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-06-09,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-06-10,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-06-11,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-06-12,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-06-13,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-06-14,error de descarga,0,0,HTTP 429
+Open-Meteo,"Viento, 2 días antes",2025-05-15,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-05-16,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-05-17,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-05-18,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-05-19,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-05-20,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-05-21,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-05-22,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-05-23,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-05-24,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-05-25,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-05-26,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-05-27,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-05-28,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-05-29,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-05-30,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-05-31,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-06-01,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-06-02,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-06-03,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-06-04,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-06-05,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-06-06,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-06-07,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-06-08,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-06-09,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-06-10,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-06-11,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-06-12,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-06-13,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-06-14,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2025-06-15,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2025-06-16,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2025-06-17,disponible,240,240,
@@ -8557,51 +8564,51 @@ Open-Meteo,"Viento, 2 días antes",2025-07-11,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2025-07-12,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2025-07-13,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2025-07-14,disponible,240,240,
-Open-Meteo,"Viento, 2 días antes",2025-07-15,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-07-16,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-07-17,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-07-18,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-07-19,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-07-20,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-07-21,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-07-22,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-07-23,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-07-24,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-07-25,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-07-26,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-07-27,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-07-28,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-07-29,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-07-30,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-07-31,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-08-01,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-08-02,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-08-03,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-08-04,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-08-05,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-08-06,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-08-07,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-08-08,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-08-09,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-08-10,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-08-11,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-08-12,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-08-13,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-08-14,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-08-15,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-08-16,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-08-17,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-08-18,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-08-19,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-08-20,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-08-21,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-08-22,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-08-23,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-08-24,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-08-25,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-08-26,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-08-27,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-08-28,error de descarga,0,0,HTTP 429
+Open-Meteo,"Viento, 2 días antes",2025-07-15,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-07-16,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-07-17,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-07-18,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-07-19,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-07-20,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-07-21,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-07-22,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-07-23,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-07-24,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-07-25,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-07-26,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-07-27,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-07-28,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-07-29,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-07-30,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-07-31,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-08-01,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-08-02,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-08-03,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-08-04,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-08-05,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-08-06,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-08-07,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-08-08,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-08-09,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-08-10,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-08-11,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-08-12,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-08-13,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-08-14,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-08-15,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-08-16,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-08-17,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-08-18,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-08-19,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-08-20,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-08-21,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-08-22,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-08-23,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-08-24,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-08-25,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-08-26,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-08-27,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-08-28,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2025-08-29,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2025-08-30,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2025-08-31,disponible,240,240,
@@ -8619,22 +8626,22 @@ Open-Meteo,"Viento, 2 días antes",2025-09-11,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2025-09-12,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2025-09-13,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2025-09-14,disponible,240,240,
-Open-Meteo,"Viento, 2 días antes",2025-09-15,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-09-16,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-09-17,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-09-18,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-09-19,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-09-20,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-09-21,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-09-22,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-09-23,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-09-24,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-09-25,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-09-26,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-09-27,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-09-28,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-09-29,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-09-30,error de descarga,0,0,HTTP 429
+Open-Meteo,"Viento, 2 días antes",2025-09-15,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-09-16,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-09-17,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-09-18,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-09-19,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-09-20,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-09-21,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-09-22,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-09-23,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-09-24,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-09-25,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-09-26,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-09-27,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-09-28,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-09-29,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-09-30,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2025-10-01,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2025-10-02,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2025-10-03,disponible,240,240,
@@ -8694,8 +8701,8 @@ Open-Meteo,"Viento, 2 días antes",2025-11-25,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2025-11-26,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2025-11-27,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2025-11-28,disponible,240,240,
-Open-Meteo,"Viento, 2 días antes",2025-11-29,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-11-30,error de descarga,0,0,HTTP 429
+Open-Meteo,"Viento, 2 días antes",2025-11-29,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-11-30,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2025-12-01,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2025-12-02,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2025-12-03,disponible,240,240,
@@ -8710,23 +8717,23 @@ Open-Meteo,"Viento, 2 días antes",2025-12-11,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2025-12-12,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2025-12-13,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2025-12-14,disponible,240,240,
-Open-Meteo,"Viento, 2 días antes",2025-12-15,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-12-16,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-12-17,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-12-18,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-12-19,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-12-20,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-12-21,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-12-22,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-12-23,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-12-24,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-12-25,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-12-26,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-12-27,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-12-28,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-12-29,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-12-30,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2025-12-31,error de descarga,0,0,HTTP 429
+Open-Meteo,"Viento, 2 días antes",2025-12-15,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-12-16,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-12-17,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-12-18,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-12-19,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-12-20,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-12-21,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-12-22,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-12-23,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-12-24,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-12-25,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-12-26,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-12-27,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-12-28,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-12-29,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-12-30,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2025-12-31,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2026-01-01,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2026-01-02,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2026-01-03,disponible,240,240,
@@ -8755,82 +8762,82 @@ Open-Meteo,"Viento, 2 días antes",2026-01-25,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2026-01-26,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2026-01-27,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2026-01-28,disponible,240,240,
-Open-Meteo,"Viento, 2 días antes",2026-01-29,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-01-30,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-01-31,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-02-01,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-02-02,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-02-03,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-02-04,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-02-05,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-02-06,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-02-07,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-02-08,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-02-09,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-02-10,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-02-11,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-02-12,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-02-13,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-02-14,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-02-15,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-02-16,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-02-17,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-02-18,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-02-19,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-02-20,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-02-21,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-02-22,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-02-23,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-02-24,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-02-25,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-02-26,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-02-27,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-02-28,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-03-01,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-03-02,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-03-03,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-03-04,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-03-05,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-03-06,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-03-07,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-03-08,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-03-09,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-03-10,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-03-11,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-03-12,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-03-13,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-03-14,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-03-15,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-03-16,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-03-17,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-03-18,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-03-19,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-03-20,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-03-21,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-03-22,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-03-23,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-03-24,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-03-25,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-03-26,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-03-27,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-03-28,error de descarga,0,0,HTTP 429
+Open-Meteo,"Viento, 2 días antes",2026-01-29,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-01-30,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-01-31,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-02-01,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-02-02,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-02-03,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-02-04,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-02-05,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-02-06,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-02-07,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-02-08,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-02-09,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-02-10,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-02-11,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-02-12,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-02-13,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-02-14,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-02-15,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-02-16,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-02-17,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-02-18,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-02-19,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-02-20,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-02-21,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-02-22,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-02-23,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-02-24,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-02-25,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-02-26,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-02-27,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-02-28,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-03-01,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-03-02,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-03-03,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-03-04,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-03-05,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-03-06,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-03-07,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-03-08,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-03-09,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-03-10,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-03-11,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-03-12,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-03-13,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-03-14,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-03-15,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-03-16,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-03-17,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-03-18,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-03-19,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-03-20,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-03-21,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-03-22,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-03-23,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-03-24,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-03-25,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-03-26,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-03-27,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-03-28,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2026-03-29,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2026-03-30,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2026-03-31,disponible,240,240,
-Open-Meteo,"Viento, 2 días antes",2026-04-01,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-04-02,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-04-03,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-04-04,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-04-05,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-04-06,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-04-07,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-04-08,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-04-09,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-04-10,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-04-11,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-04-12,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-04-13,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-04-14,error de descarga,0,0,HTTP 429
+Open-Meteo,"Viento, 2 días antes",2026-04-01,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-04-02,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-04-03,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-04-04,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-04-05,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-04-06,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-04-07,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-04-08,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-04-09,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-04-10,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-04-11,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-04-12,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-04-13,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-04-14,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2026-04-15,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2026-04-16,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2026-04-17,disponible,240,240,
@@ -8845,8 +8852,8 @@ Open-Meteo,"Viento, 2 días antes",2026-04-25,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2026-04-26,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2026-04-27,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2026-04-28,disponible,240,240,
-Open-Meteo,"Viento, 2 días antes",2026-04-29,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-04-30,error de descarga,0,0,HTTP 429
+Open-Meteo,"Viento, 2 días antes",2026-04-29,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-04-30,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2026-05-01,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2026-05-02,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2026-05-03,disponible,240,240,
@@ -8875,9 +8882,9 @@ Open-Meteo,"Viento, 2 días antes",2026-05-25,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2026-05-26,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2026-05-27,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2026-05-28,disponible,240,240,
-Open-Meteo,"Viento, 2 días antes",2026-05-29,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-05-30,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-05-31,error de descarga,0,0,HTTP 429
+Open-Meteo,"Viento, 2 días antes",2026-05-29,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-05-30,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-05-31,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2026-06-01,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2026-06-02,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2026-06-03,disponible,240,240,
@@ -8922,37 +8929,37 @@ Open-Meteo,"Viento, 2 días antes",2026-07-11,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2026-07-12,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2026-07-13,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2026-07-14,disponible,240,240,
-Open-Meteo,"Viento, 2 días antes",2026-07-15,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-07-16,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-07-17,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-07-18,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-07-19,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-07-20,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-07-21,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-07-22,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-07-23,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-07-24,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-07-25,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-07-26,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-07-27,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-07-28,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-07-29,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-07-30,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-07-31,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-08-01,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-08-02,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-08-03,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-08-04,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-08-05,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-08-06,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-08-07,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-08-08,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-08-09,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-08-10,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-08-11,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-08-12,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-08-13,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-08-14,error de descarga,0,0,HTTP 429
+Open-Meteo,"Viento, 2 días antes",2026-07-15,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-07-16,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-07-17,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-07-18,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-07-19,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-07-20,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-07-21,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-07-22,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-07-23,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-07-24,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-07-25,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-07-26,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-07-27,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-07-28,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-07-29,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-07-30,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-07-31,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-08-01,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-08-02,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-08-03,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-08-04,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-08-05,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-08-06,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-08-07,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-08-08,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-08-09,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-08-10,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-08-11,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-08-12,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-08-13,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-08-14,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2026-08-15,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2026-08-16,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2026-08-17,disponible,240,240,
@@ -8967,9 +8974,9 @@ Open-Meteo,"Viento, 2 días antes",2026-08-25,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2026-08-26,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2026-08-27,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2026-08-28,disponible,240,240,
-Open-Meteo,"Viento, 2 días antes",2026-08-29,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-08-30,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-08-31,error de descarga,0,0,HTTP 429
+Open-Meteo,"Viento, 2 días antes",2026-08-29,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-08-30,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-08-31,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2026-09-01,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2026-09-02,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2026-09-03,disponible,240,240,
@@ -8984,22 +8991,22 @@ Open-Meteo,"Viento, 2 días antes",2026-09-11,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2026-09-12,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2026-09-13,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2026-09-14,disponible,240,240,
-Open-Meteo,"Viento, 2 días antes",2026-09-15,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-09-16,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-09-17,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-09-18,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-09-19,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-09-20,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-09-21,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-09-22,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-09-23,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-09-24,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-09-25,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-09-26,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-09-27,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-09-28,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-09-29,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-09-30,error de descarga,0,0,HTTP 429
+Open-Meteo,"Viento, 2 días antes",2026-09-15,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-09-16,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-09-17,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-09-18,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-09-19,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-09-20,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-09-21,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-09-22,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-09-23,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-09-24,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-09-25,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-09-26,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-09-27,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-09-28,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-09-29,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-09-30,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2026-10-01,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2026-10-02,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2026-10-03,disponible,240,240,
@@ -9028,39 +9035,39 @@ Open-Meteo,"Viento, 2 días antes",2026-10-25,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2026-10-26,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2026-10-27,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2026-10-28,disponible,240,240,
-Open-Meteo,"Viento, 2 días antes",2026-10-29,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-10-30,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-10-31,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-11-01,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-11-02,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-11-03,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-11-04,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-11-05,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-11-06,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-11-07,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-11-08,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-11-09,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-11-10,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-11-11,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-11-12,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-11-13,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-11-14,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-11-15,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-11-16,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-11-17,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-11-18,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-11-19,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-11-20,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-11-21,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-11-22,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-11-23,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-11-24,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-11-25,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-11-26,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-11-27,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-11-28,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-11-29,error de descarga,0,0,HTTP 429
-Open-Meteo,"Viento, 2 días antes",2026-11-30,error de descarga,0,0,HTTP 429
+Open-Meteo,"Viento, 2 días antes",2026-10-29,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-10-30,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-10-31,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-11-01,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-11-02,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-11-03,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-11-04,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-11-05,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-11-06,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-11-07,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-11-08,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-11-09,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-11-10,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-11-11,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-11-12,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-11-13,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-11-14,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-11-15,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-11-16,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-11-17,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-11-18,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-11-19,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-11-20,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-11-21,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-11-22,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-11-23,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-11-24,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-11-25,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-11-26,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-11-27,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-11-28,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-11-29,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-11-30,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2026-12-01,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2026-12-02,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2026-12-03,disponible,240,240,
@@ -9084,3 +9091,4 @@ Open-Meteo,"Viento, 2 días antes",2026-12-20,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2026-12-21,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2026-12-22,disponible,240,240,
 Open-Meteo,"Viento, 2 días antes",2026-12-23,disponible,240,240,
+Open-Meteo,"Viento, 2 días antes",2026-12-24,disponible,240,240,
